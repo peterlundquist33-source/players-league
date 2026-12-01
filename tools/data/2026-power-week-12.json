@@ -1,0 +1,760 @@
+{
+  "generated": "2026-12-01T16:24:30",
+  "board": {
+    "season": 2026,
+    "week": 12,
+    "next_week": 13,
+    "gp": 12,
+    "w_results": 0.8,
+    "rows": [
+      {
+        "owner": "Adam",
+        "team": "Uncut Cokerr",
+        "score": 67.0,
+        "results_score": 62.2,
+        "roster_score": 86.1,
+        "gp": 12,
+        "record": "8-4",
+        "streak": "W1",
+        "pf": 1637.4,
+        "pa": 1413.8,
+        "pf_pg": 136.5,
+        "allplay": [
+          90,
+          42,
+          0
+        ],
+        "allplay_pct": 68.2,
+        "form": [
+          13,
+          20,
+          0
+        ],
+        "form_pct": 39.4,
+        "luck": -0.2,
+        "last3": [
+          106.06,
+          99.46,
+          144.12
+        ],
+        "best_week": [
+          9,
+          170.78
+        ],
+        "worst_week": [
+          11,
+          99.46
+        ],
+        "proj_next": 136.3,
+        "proj_avg": 132.9,
+        "next_opp": "John",
+        "draft_roster": 88.7,
+        "base_rank": 1,
+        "rank": 1,
+        "ranks": {
+          "pf_pg": "1st of 12",
+          "pf": "1st of 12",
+          "pa": "7th of 12",
+          "allplay_pct": "1st of 12",
+          "form_pct": "9th of 12",
+          "proj_avg": "1st of 12",
+          "draft_roster": "T-2nd of 12",
+          "luck": "T-5th of 12"
+        },
+        "prev_rank": 1,
+        "move": 0
+      },
+      {
+        "owner": "Christian",
+        "team": "The Aura Farm",
+        "score": 64.3,
+        "results_score": 66.3,
+        "roster_score": 56.1,
+        "gp": 12,
+        "record": "6-6",
+        "streak": "W1",
+        "pf": 1559.0,
+        "pa": 1460.0,
+        "pf_pg": 129.9,
+        "allplay": [
+          89,
+          43,
+          0
+        ],
+        "allplay_pct": 67.4,
+        "form": [
+          30,
+          3,
+          0
+        ],
+        "form_pct": 90.9,
+        "luck": -2.1,
+        "last3": [
+          149.88,
+          133.74,
+          153.12
+        ],
+        "best_week": [
+          4,
+          157.48
+        ],
+        "worst_week": [
+          5,
+          103.14
+        ],
+        "proj_next": 127.6,
+        "proj_avg": 117.9,
+        "next_opp": "Grant",
+        "draft_roster": 88.7,
+        "base_rank": 2,
+        "rank": 2,
+        "ranks": {
+          "pf_pg": "2nd of 12",
+          "pf": "2nd of 12",
+          "pa": "10th of 12",
+          "allplay_pct": "2nd of 12",
+          "form_pct": "1st of 12",
+          "proj_avg": "5th of 12",
+          "draft_roster": "T-2nd of 12",
+          "luck": "T-11th of 12"
+        },
+        "prev_rank": 2,
+        "move": 0
+      },
+      {
+        "owner": "Mitchell",
+        "team": "Finding Nico",
+        "score": 58.2,
+        "results_score": 54.2,
+        "roster_score": 74.2,
+        "gp": 12,
+        "record": "4-8",
+        "streak": "L1",
+        "pf": 1436.5,
+        "pa": 1589.3,
+        "pf_pg": 119.7,
+        "allplay": [
+          67,
+          65,
+          0
+        ],
+        "allplay_pct": 50.8,
+        "form": [
+          29,
+          4,
+          0
+        ],
+        "form_pct": 87.9,
+        "luck": -2.1,
+        "last3": [
+          149.02,
+          162.9,
+          140.44
+        ],
+        "best_week": [
+          11,
+          162.9
+        ],
+        "worst_week": [
+          2,
+          73.0
+        ],
+        "proj_next": 129.7,
+        "proj_avg": 126.9,
+        "next_opp": "Kaleb",
+        "draft_roster": 84.6,
+        "base_rank": 3,
+        "rank": 3,
+        "ranks": {
+          "pf_pg": "4th of 12",
+          "pf": "4th of 12",
+          "pa": "12th of 12",
+          "allplay_pct": "6th of 12",
+          "form_pct": "2nd of 12",
+          "proj_avg": "2nd of 12",
+          "draft_roster": "7th of 12",
+          "luck": "T-11th of 12"
+        },
+        "prev_rank": 4,
+        "move": 1
+      },
+      {
+        "owner": "John",
+        "team": "RIPukachu",
+        "score": 56.4,
+        "results_score": 60.7,
+        "roster_score": 39.4,
+        "gp": 12,
+        "record": "7-5",
+        "streak": "W2",
+        "pf": 1556.7,
+        "pa": 1411.8,
+        "pf_pg": 129.7,
+        "allplay": [
+          86,
+          46,
+          0
+        ],
+        "allplay_pct": 65.2,
+        "form": [
+          18,
+          15,
+          0
+        ],
+        "form_pct": 54.5,
+        "luck": -0.8,
+        "last3": [
+          110.2,
+          134.34,
+          121.3
+        ],
+        "best_week": [
+          5,
+          172.72
+        ],
+        "worst_week": [
+          2,
+          81.72
+        ],
+        "proj_next": 118.3,
+        "proj_avg": 109.5,
+        "next_opp": "Adam",
+        "draft_roster": 80.5,
+        "base_rank": 4,
+        "rank": 4,
+        "ranks": {
+          "pf_pg": "3rd of 12",
+          "pf": "3rd of 12",
+          "pa": "6th of 12",
+          "allplay_pct": "3rd of 12",
+          "form_pct": "6th of 12",
+          "proj_avg": "9th of 12",
+          "draft_roster": "T-9th of 12",
+          "luck": "8th of 12"
+        },
+        "prev_rank": 3,
+        "move": -1
+      },
+      {
+        "owner": "Grant",
+        "team": "Amon that inhaler",
+        "score": 54.7,
+        "results_score": 52.5,
+        "roster_score": 63.6,
+        "gp": 12,
+        "record": "6-6",
+        "streak": "W1",
+        "pf": 1413.5,
+        "pa": 1421.3,
+        "pf_pg": 117.8,
+        "allplay": [
+          68,
+          64,
+          0
+        ],
+        "allplay_pct": 51.5,
+        "form": [
+          20,
+          13,
+          0
+        ],
+        "form_pct": 60.6,
+        "luck": -0.2,
+        "last3": [
+          148.52,
+          121.36,
+          109.16
+        ],
+        "best_week": [
+          7,
+          158.6
+        ],
+        "worst_week": [
+          3,
+          84.42
+        ],
+        "proj_next": 117.2,
+        "proj_avg": 121.7,
+        "next_opp": "Christian",
+        "draft_roster": 80.5,
+        "base_rank": 5,
+        "rank": 5,
+        "ranks": {
+          "pf_pg": "5th of 12",
+          "pf": "5th of 12",
+          "pa": "8th of 12",
+          "allplay_pct": "5th of 12",
+          "form_pct": "T-3rd of 12",
+          "proj_avg": "3rd of 12",
+          "draft_roster": "T-9th of 12",
+          "luck": "T-5th of 12"
+        },
+        "prev_rank": 5,
+        "move": 0
+      },
+      {
+        "owner": "CJ",
+        "team": "Taylor Gang",
+        "score": 48.9,
+        "results_score": 52.0,
+        "roster_score": 36.4,
+        "gp": 12,
+        "record": "7-5",
+        "streak": "W3",
+        "pf": 1386.4,
+        "pa": 1362.2,
+        "pf_pg": 115.5,
+        "allplay": [
+          63,
+          69,
+          0
+        ],
+        "allplay_pct": 47.7,
+        "form": [
+          20,
+          13,
+          0
+        ],
+        "form_pct": 60.6,
+        "luck": 1.3,
+        "last3": [
+          118.28,
+          105.18,
+          166.4
+        ],
+        "best_week": [
+          12,
+          166.4
+        ],
+        "worst_week": [
+          7,
+          90.92
+        ],
+        "proj_next": 100.8,
+        "proj_avg": 108.0,
+        "next_opp": "Leif",
+        "draft_roster": 83.3,
+        "base_rank": 6,
+        "rank": 6,
+        "ranks": {
+          "pf_pg": "7th of 12",
+          "pf": "7th of 12",
+          "pa": "3rd of 12",
+          "allplay_pct": "7th of 12",
+          "form_pct": "T-3rd of 12",
+          "proj_avg": "10th of 12",
+          "draft_roster": "8th of 12",
+          "luck": "3rd of 12"
+        },
+        "prev_rank": 9,
+        "move": 3
+      },
+      {
+        "owner": "Logan",
+        "team": "Runnin' Rezac",
+        "score": 47.4,
+        "results_score": 44.8,
+        "roster_score": 57.9,
+        "gp": 12,
+        "record": "5-7",
+        "streak": "L1",
+        "pf": 1410.8,
+        "pa": 1520.9,
+        "pf_pg": 117.6,
+        "allplay": [
+          70,
+          62,
+          0
+        ],
+        "allplay_pct": 53.0,
+        "form": [
+          7,
+          26,
+          0
+        ],
+        "form_pct": 21.2,
+        "luck": -1.4,
+        "last3": [
+          117.76,
+          92.1,
+          91.44
+        ],
+        "best_week": [
+          6,
+          152.52
+        ],
+        "worst_week": [
+          3,
+          82.52
+        ],
+        "proj_next": 120.0,
+        "proj_avg": 118.8,
+        "next_opp": "Isaac",
+        "draft_roster": 85.7,
+        "base_rank": 7,
+        "rank": 7,
+        "ranks": {
+          "pf_pg": "6th of 12",
+          "pf": "6th of 12",
+          "pa": "11th of 12",
+          "allplay_pct": "4th of 12",
+          "form_pct": "11th of 12",
+          "proj_avg": "4th of 12",
+          "draft_roster": "6th of 12",
+          "luck": "10th of 12"
+        },
+        "prev_rank": 6,
+        "move": -1
+      },
+      {
+        "owner": "Isaac",
+        "team": "A Slap in the Face",
+        "score": 46.8,
+        "results_score": 46.8,
+        "roster_score": 46.6,
+        "gp": 12,
+        "record": "5-7",
+        "streak": "L3",
+        "pf": 1340.6,
+        "pa": 1422.2,
+        "pf_pg": 111.7,
+        "allplay": [
+          60,
+          72,
+          0
+        ],
+        "allplay_pct": 45.5,
+        "form": [
+          19,
+          14,
+          0
+        ],
+        "form_pct": 57.6,
+        "luck": -0.5,
+        "last3": [
+          130.34,
+          113.76,
+          119.84
+        ],
+        "best_week": [
+          9,
+          138.36
+        ],
+        "worst_week": [
+          6,
+          78.98
+        ],
+        "proj_next": 113.2,
+        "proj_avg": 113.2,
+        "next_opp": "Logan",
+        "draft_roster": 80.5,
+        "base_rank": 8,
+        "rank": 8,
+        "ranks": {
+          "pf_pg": "9th of 12",
+          "pf": "9th of 12",
+          "pa": "9th of 12",
+          "allplay_pct": "T-8th of 12",
+          "form_pct": "5th of 12",
+          "proj_avg": "6th of 12",
+          "draft_roster": "T-9th of 12",
+          "luck": "7th of 12"
+        },
+        "prev_rank": 7,
+        "move": -1
+      },
+      {
+        "owner": "Leif",
+        "team": "Joey Lunchbox",
+        "score": 46.6,
+        "results_score": 49.7,
+        "roster_score": 34.2,
+        "gp": 12,
+        "record": "8-4",
+        "streak": "L1",
+        "pf": 1362.9,
+        "pa": 1321.6,
+        "pf_pg": 113.6,
+        "allplay": [
+          60,
+          72,
+          0
+        ],
+        "allplay_pct": 45.5,
+        "form": [
+          15,
+          18,
+          0
+        ],
+        "form_pct": 45.5,
+        "luck": 2.5,
+        "last3": [
+          129.44,
+          119.76,
+          90.34
+        ],
+        "best_week": [
+          5,
+          164.3
+        ],
+        "worst_week": [
+          8,
+          64.66
+        ],
+        "proj_next": 98.7,
+        "proj_avg": 107.0,
+        "next_opp": "CJ",
+        "draft_roster": 79.5,
+        "base_rank": 9,
+        "rank": 9,
+        "ranks": {
+          "pf_pg": "8th of 12",
+          "pf": "8th of 12",
+          "pa": "2nd of 12",
+          "allplay_pct": "T-8th of 12",
+          "form_pct": "T-7th of 12",
+          "proj_avg": "11th of 12",
+          "draft_roster": "12th of 12",
+          "luck": "2nd of 12"
+        },
+        "prev_rank": 8,
+        "move": -1
+      },
+      {
+        "owner": "Kaleb",
+        "team": "PA Dive Your Way",
+        "score": 39.7,
+        "results_score": 44.5,
+        "roster_score": 20.2,
+        "gp": 12,
+        "record": "8-4",
+        "streak": "W3",
+        "pf": 1252.8,
+        "pa": 1219.3,
+        "pf_pg": 104.4,
+        "allplay": [
+          49,
+          83,
+          0
+        ],
+        "allplay_pct": 37.1,
+        "form": [
+          15,
+          18,
+          0
+        ],
+        "form_pct": 45.5,
+        "luck": 3.5,
+        "last3": [
+          127.42,
+          108.66,
+          112.62
+        ],
+        "best_week": [
+          3,
+          132.84
+        ],
+        "worst_week": [
+          8,
+          62.74
+        ],
+        "proj_next": 90.1,
+        "proj_avg": 99.9,
+        "next_opp": "Mitchell",
+        "draft_roster": 86.0,
+        "base_rank": 10,
+        "rank": 10,
+        "ranks": {
+          "pf_pg": "12th of 12",
+          "pf": "12th of 12",
+          "pa": "1st of 12",
+          "allplay_pct": "10th of 12",
+          "form_pct": "T-7th of 12",
+          "proj_avg": "12th of 12",
+          "draft_roster": "T-4th of 12",
+          "luck": "1st of 12"
+        },
+        "prev_rank": 10,
+        "move": 0
+      },
+      {
+        "owner": "Peter",
+        "team": "The Basement Of KK",
+        "score": 35.4,
+        "results_score": 33.4,
+        "roster_score": 43.4,
+        "gp": 12,
+        "record": "5-7",
+        "streak": "L5",
+        "pf": 1263.2,
+        "pa": 1384.6,
+        "pf_pg": 105.3,
+        "allplay": [
+          45,
+          87,
+          0
+        ],
+        "allplay_pct": 34.1,
+        "form": [
+          4,
+          29,
+          0
+        ],
+        "form_pct": 12.1,
+        "luck": 0.9,
+        "last3": [
+          118.02,
+          66.3,
+          85.94
+        ],
+        "best_week": [
+          4,
+          162.98
+        ],
+        "worst_week": [
+          11,
+          66.3
+        ],
+        "proj_next": 109.9,
+        "proj_avg": 111.6,
+        "next_opp": "Noah",
+        "draft_roster": 89.1,
+        "base_rank": 11,
+        "rank": 11,
+        "ranks": {
+          "pf_pg": "11th of 12",
+          "pf": "11th of 12",
+          "pa": "5th of 12",
+          "allplay_pct": "T-11th of 12",
+          "form_pct": "12th of 12",
+          "proj_avg": "7th of 12",
+          "draft_roster": "1st of 12",
+          "luck": "4th of 12"
+        },
+        "prev_rank": 11,
+        "move": 0
+      },
+      {
+        "owner": "Noah",
+        "team": "Think I Heard A Bell",
+        "score": 34.5,
+        "results_score": 32.7,
+        "roster_score": 41.5,
+        "gp": 12,
+        "record": "3-9",
+        "streak": "L3",
+        "pf": 1277.7,
+        "pa": 1370.7,
+        "pf_pg": 106.5,
+        "allplay": [
+          45,
+          87,
+          0
+        ],
+        "allplay_pct": 34.1,
+        "form": [
+          8,
+          25,
+          0
+        ],
+        "form_pct": 24.2,
+        "luck": -1.1,
+        "last3": [
+          91.42,
+          89.16,
+          127.4
+        ],
+        "best_week": [
+          8,
+          143.06
+        ],
+        "worst_week": [
+          3,
+          79.56
+        ],
+        "proj_next": 109.9,
+        "proj_avg": 110.6,
+        "next_opp": "Peter",
+        "draft_roster": 86.0,
+        "base_rank": 12,
+        "rank": 12,
+        "ranks": {
+          "pf_pg": "10th of 12",
+          "pf": "10th of 12",
+          "pa": "4th of 12",
+          "allplay_pct": "T-11th of 12",
+          "form_pct": "10th of 12",
+          "proj_avg": "8th of 12",
+          "draft_roster": "T-4th of 12",
+          "luck": "9th of 12"
+        },
+        "prev_rank": 12,
+        "move": 0
+      }
+    ],
+    "has_prev": true
+  },
+  "copies": [
+    {
+      "headline": "Adam's Scoring Still Buys The Benefit",
+      "body": "Adam is 8-4 with 136.5 a game, first of 12, and a 90-42 all-play that says he's earned every bit of it. Luck sits at -0.2 \u2014 nothing gifted. The quibble: the last three weeks went 106.1, 99.5, 144.1, a 39% all-play stretch that ranks 9th of 12, so the floor exists. Jaxon Smith-Njigba at 25 and Bucky Irving at 23 keep it afloat, and the roster projects 133 a week, best of 12. Mr. Consistent, defending champ, 136 projected against John. Fine.",
+      "pick": null
+    },
+    {
+      "headline": "6-6 Is A Clerical Error",
+      "body": "Christian is 6-6 and it's a lie. The Aura Farm is 2nd of 12 in scoring at 129.9 a week, 89-43 in all-play \u2014 also 2nd \u2014 and sitting at minus 2.1 wins versus expected, which is the statistical way of saying he's been mugged. The last three weeks: 149.9, 133.7, 153.1, and a 30-3 all-play run that's 1st of 12. CeeDee Lamb and George Kittle are doing exactly what an 89 draft grade promised. Week 13 projects 128 against Grant. The record will correct itself.",
+      "pick": null
+    },
+    {
+      "headline": "4-8 And Still The Scariest Roster Left",
+      "body": "Mitchell is 4-8 and it's a lie. He's averaging 119.7 a game, 4th of 12, he's absorbed 1589.3 points against \u2014 the most in the league \u2014 and his luck sits at -2.1 wins, T-11th of 12. The last three weeks he put up 149.0, 162.9 and 140.4 and went 29-4 on all-play, 88%, 2nd of 12. The roster projects 127 a week, 2nd of 12, with Jahmyr Gibbs at 28 and Nico Collins finally justifying the team name. Kaleb gets him Week 13. Good luck.",
+      "pick": null
+    },
+    {
+      "headline": "John's Scoring Is Real, The Roster Isn't",
+      "body": "John is 7-5 with an 86-46 all-play, 3rd of 12, and 129.7 a week, also 3rd of 12 \u2014 this isn't smoke. Luck sits at -0.8, so if anything he's been shorted. The problem is what's left: the roster index is 39, the best lineup projects around 110 a week, 9th of 12, and Caleb Williams, Kyren Williams and Tee Higgins are all tagged questionable. Trey McBride at 15 is the only sure thing. Week 13 projects 118 against Adam, who has never had a losing season. Big brother needs his bodies back.",
+      "pick": null
+    },
+    {
+      "headline": "Grant's Roster Finally Caught Up To Him",
+      "body": "Grant sits at 6-6 with an all-play of 68-64, luck of -0.2, and a points average of 117.8 that's 5th of 12 \u2014 which is to say this is exactly the team he is, no more, no less. The draft-night roster graded 80, T-9th of 12, so the fact that it now projects 122 a week, 3rd of 12, is either shrewd waiver work or the law of averages apologizing. Last three weeks: 148.5, 121.4, 109.2 and a 20-13 all-play. Amon-Ra St. Brown projects 19 against Christian. Breathe.",
+      "pick": null
+    },
+    {
+      "headline": "CJ Rides Three Straight Into Thin Air",
+      "body": "CJ is 7-5 on a three-game heater that peaked with a season-high 166.4, and he's gone 20-13 all-play over that stretch \u2014 61%, T-3rd of 12. Credit where it's due. The trouble is everything underneath: 48% all-play on the season, 7th of 12 in scoring, and +1.3 wins of luck, 3rd-luckiest in the league. The roster index sits at 36, and this group projects 108 a week, 10th of 12. Tyler Shough is questionable, Jonathan Taylor projects zero. Week 13 pencils in 101 against Leif. Enjoy the streak.",
+      "pick": null
+    },
+    {
+      "headline": "Logan's Roster Keeps Writing Checks His Lineup Won't Cash",
+      "body": "Logan is 5-7 with a 70-62 all-play, 4th of 12, and a luck figure of -1.4 \u2014 he's been scoring like a playoff team and collecting losses anyway, which is the most Logan thing imaginable for a guy who took two #1 seeds and won zero playoff games with them. The problem is the last three weeks: 117.8, 92.1, 91.4, a 7-26 all-play, 21%, 11th of 12. Justin Jefferson and Joe Burrow are still here, the roster projects 119 a week, 4th of 12. He defended the dress all season. He may not have to.",
+      "pick": null
+    },
+    {
+      "headline": "Three Straight Losses, Zero Tragic Backstory",
+      "body": "Isaac has lost three in a row while scoring 130.3, 113.8 and 119.8 \u2014 a 19-14 all-play over that stretch, 58%, fifth-best of 12. So yes, the schedule has been rude. But let's not build a monument to it: luck sits at -0.5 wins, basically neutral, and 111.7 a game ranks 9th of 12. The 60-72 all-play is the honest number, and it says 5-7 is roughly correct. Ja'Marr Chase and Malik Nabers deserve better teammates. Week 13 projects 113 against Logan.",
+      "pick": null
+    },
+    {
+      "headline": "8-4 On Paper, 46 Percent In Reality",
+      "body": "Leif's 8-4 is the most expensive fiction in the league. His all-play record is 60-72 \u2014 46 percent, T-8th of 12 \u2014 and he's +2.5 wins above expected, 2nd-luckiest of 12, which is a polite way of saying four teams have gift-wrapped him Sundays. The 1321.6 points against, 2nd-fewest, is the real MVP. Josh Allen and Christian McCaffrey are legitimate, but 113.6 a game is 8th and last week's 90.3 wasn't an accident after a 64.7 floor in Week 8. Roster projects 107 a week, 11th of 12. The math is coming.",
+      "pick": null
+    },
+    {
+      "headline": "8-4 On Paper, 104.4 In Reality",
+      "body": "Kaleb is 8-4 and nothing about it is real. He averages 104.4 a game, 12th of 12, and his all-play record is 49-83 \u2014 a 37% winner masquerading as a contender because his opponents have been generous enough to score less than anyone else's (1,219.3 against, fewest in the league). Luck is +3.5 wins, the biggest cushion out there. The W3 streak came on 127.4, 108.7 and 112.6. The 86 draft grade has rotted into a backfield of Bam Knight doubtful, RJ Harvey on IR and Ashton Jeanty projected at zero. Week 13 projects 90.",
+      "pick": null
+    },
+    {
+      "headline": "Best Draft In The League, Worst Month",
+      "body": "Peter drafted the best roster in the room \u2014 89 out of 100, first of twelve \u2014 and has turned it into 105.3 points a game, 11th of 12. The last three weeks: 118.0, 66.3, 85.9, an all-play of 4-29 over that stretch, 12 percent, dead last. The 66.3 in Week 11 is a season low by nearly 20. He's 5-7 while actually outscoring his record by 0.9 wins, so this is the generous version. Bijan Robinson projects 21 next week, Brock Bowers is out, and Noah is waiting.",
+      "pick": null
+    },
+    {
+      "headline": "The Postseason Assassin Never Made The Postseason",
+      "body": "Noah drafted fine \u2014 86 out of 100, T-4th in the league \u2014 and has spent twelve weeks proving a draft grade is not a season. The 3-9 record isn't a fluke of scheduling, either: an all-play mark of 45-87 says he's genuinely been outscored by most of the league most weeks, and luck at -1.1 barely softens it. The last three games read 91.4, 89.2, 127.4, which is one decent Sunday wrapped in two apologies. Jayden Daniels and James Cook III project 111 a week. Week 13 is Peter. The dress is circling.",
+      "pick": null
+    }
+  ],
+  "intro": "Adam holds the top spot on merit: 136.5 points per game, a 68% all-play mark, and a luck figure of -0.2 that says the 8-4 record is the real thing rather than a schedule gift. At the other end, Noah's 3-9 is ugly but his 106.5 per game is actually better than Kaleb's 104.4, and the -1.1 luck says he's been beaten up fairly, which is somehow worse \u2014 he's just the least dangerous roster in the league at a 34% all-play, tied with Peter until you check the decimals and find Peter a hair ahead on score, 35.4 to 34.5. The mover of the week is CJ, who jumped from ninth to sixth on a 61% form rating despite a 48% all-play and the second-lowest projection on the board at 101, so enjoy it while it lasts. Meanwhile Mitchell sits third at 4-8, which is the kind of sentence that should make nine other managers check their matchup history."
+}
