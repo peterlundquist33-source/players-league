@@ -8,39 +8,39 @@
      {
       "name": "Dak Prescott",
       "pos": "QB",
-      "rank": 55,
-      "value": 12.5
+      "rank": 64,
+      "value": 9.9
      },
      {
       "name": "Jordan Mason",
       "pos": "RB",
-      "rank": 139,
-      "value": 2.5
+      "rank": 138,
+      "value": 2.6
      }
     ],
-    "value": 15.1
+    "value": 12.5
    },
    "Peter": {
     "players": [
      {
       "name": "Josh Jacobs",
       "pos": "RB",
-      "rank": 89,
-      "value": 6.2
+      "rank": 49,
+      "value": 14.9
      },
      {
       "name": "Chris Brooks",
       "pos": "RB",
-      "rank": 318,
+      "rank": 342,
       "value": 0.5
      }
     ],
-    "value": 6.7
+    "value": 15.4
    }
   },
-  "winner": "Mitchell",
-  "margin": 8.4,
-  "grade": "SLIGHT EDGE"
+  "winner": null,
+  "margin": 2.9,
+  "grade": "EVEN"
  },
  {
   "id": "bd5ad126-f34b-47b5-ac5f-2360c12a4c5c",
@@ -62,15 +62,15 @@
      {
       "name": "Mike Evans",
       "pos": "WR",
-      "rank": 40,
-      "value": 18.5
+      "rank": 35,
+      "value": 20.5
      }
     ],
-    "value": 18.5
+    "value": 20.5
    }
   },
   "winner": "Leif",
-  "margin": 8.2,
+  "margin": 10.2,
   "grade": "SLIGHT EDGE"
  },
  {
@@ -82,39 +82,39 @@
      {
       "name": "Saquon Barkley",
       "pos": "RB",
-      "rank": 91,
-      "value": 5.9
+      "rank": 75,
+      "value": 8.2
      },
      {
       "name": "J.K. Dobbins",
       "pos": "RB",
-      "rank": 223,
-      "value": 1.3
+      "rank": 258,
+      "value": 0.5
      }
     ],
-    "value": 7.1
+    "value": 8.8
    },
    "Logan": {
     "players": [
      {
       "name": "Jaylen Warren",
       "pos": "RB",
-      "rank": 38,
-      "value": 19.3
+      "rank": 48,
+      "value": 15.3
      },
      {
       "name": "DK Metcalf",
       "pos": "WR",
-      "rank": 68,
-      "value": 9.3
+      "rank": 77,
+      "value": 8.0
      }
     ],
-    "value": 28.6
+    "value": 23.2
    }
   },
   "winner": "Logan",
-  "margin": 21.5,
-  "grade": "CLEAR WIN"
+  "margin": 14.4,
+  "grade": "SLIGHT EDGE"
  },
  {
   "id": "42ea53b8-c7c5-40c2-a874-2045f4dd9922",
@@ -125,11 +125,11 @@
      {
       "name": "Juwan Johnson",
       "pos": "TE",
-      "rank": 157,
-      "value": 1.9
+      "rank": 174,
+      "value": 1.8
      }
     ],
-    "value": 1.9
+    "value": 1.8
    },
    "Grant": {
     "players": [
@@ -144,7 +144,7 @@
    }
   },
   "winner": null,
-  "margin": 2.8,
+  "margin": 2.9,
   "grade": "EVEN"
  },
  {
@@ -156,8 +156,8 @@
      {
       "name": "Emanuel Wilson",
       "pos": "RB",
-      "rank": 284,
-      "value": 0.5
+      "rank": 226,
+      "value": 1.2
      },
      {
       "name": "Jalen Hurts",
@@ -168,33 +168,33 @@
      {
       "name": "DK Metcalf",
       "pos": "WR",
-      "rank": 68,
-      "value": 9.3
+      "rank": 77,
+      "value": 8.0
      }
     ],
-    "value": 10.3
+    "value": 9.7
    },
    "Logan": {
     "players": [
      {
       "name": "Joe Burrow",
       "pos": "QB",
-      "rank": 22,
-      "value": 34.5
+      "rank": 23,
+      "value": 33.0
      },
      {
       "name": "Zach Charbonnet",
       "pos": "RB",
-      "rank": 82,
-      "value": 7.2
+      "rank": 42,
+      "value": 17.7
      }
     ],
-    "value": 41.7
+    "value": 50.7
    }
   },
   "winner": "Logan",
-  "margin": 31.4,
-  "grade": "CLEAR WIN"
+  "margin": 41.0,
+  "grade": "ROBBERY"
  },
  {
   "id": "4425e053-b0e2-4281-9250-4760d2472b58",
@@ -216,15 +216,15 @@
      {
       "name": "Jaylen Waddle",
       "pos": "WR",
-      "rank": 64,
-      "value": 9.9
+      "rank": 66,
+      "value": 9.6
      }
     ],
-    "value": 9.9
+    "value": 9.6
    }
   },
   "winner": null,
-  "margin": 0.4,
+  "margin": 0.7,
   "grade": "EVEN"
  },
  {
@@ -247,16 +247,16 @@
      {
       "name": "Tee Higgins",
       "pos": "WR",
-      "rank": 15,
-      "value": 45
+      "rank": 18,
+      "value": 40.5
      }
     ],
-    "value": 45.0
+    "value": 40.5
    }
   },
   "winner": "John",
-  "margin": 15.0,
-  "grade": "CLEAR WIN"
+  "margin": 10.5,
+  "grade": "SLIGHT EDGE"
  },
  {
   "id": "73f5c968-d39c-439c-9a7c-0ca2144afc19",
@@ -267,8 +267,8 @@
      {
       "name": "Antonio Williams",
       "pos": "WR",
-      "rank": 93,
-      "value": 5.5
+      "rank": 157,
+      "value": 1.9
      },
      {
       "name": "Sam LaPorta",
@@ -279,32 +279,32 @@
      {
       "name": "Jayden Daniels",
       "pos": "QB",
-      "rank": 78,
-      "value": 7.8
+      "rank": 95,
+      "value": 5.2
      }
     ],
-    "value": 18.8
+    "value": 12.6
    },
    "Adam": {
     "players": [
      {
       "name": "Colston Loveland",
       "pos": "TE",
-      "rank": 127,
-      "value": 3.1
+      "rank": 113,
+      "value": 3.9
      },
      {
       "name": "Mike Washington Jr.",
       "pos": "RB",
-      "rank": 174,
-      "value": 1.8
+      "rank": 180,
+      "value": 1.7
      }
     ],
-    "value": 4.9
+    "value": 5.5
    }
   },
   "winner": "Noah",
-  "margin": 13.9,
+  "margin": 7.1,
   "grade": "SLIGHT EDGE"
  },
  {
@@ -316,26 +316,88 @@
      {
       "name": "Jaylen Warren",
       "pos": "RB",
-      "rank": 38,
-      "value": 19.3
+      "rank": 48,
+      "value": 15.3
      }
     ],
-    "value": 19.3
+    "value": 15.3
    },
    "Logan": {
     "players": [
      {
       "name": "Josh Jacobs",
       "pos": "RB",
-      "rank": 89,
-      "value": 6.2
+      "rank": 49,
+      "value": 14.9
      }
     ],
-    "value": 6.2
+    "value": 14.9
    }
   },
-  "winner": "Peter",
-  "margin": 13.1,
+  "winner": null,
+  "margin": 0.4,
+  "grade": "EVEN"
+ },
+ {
+  "id": "135d57c2-0468-4fb9-ab13-50f768fbf450",
+  "date": "2026-12-01T20:56:51.493000+00:00",
+  "sides": {
+   "Grant": {
+    "players": [
+     {
+      "name": "Jeremiyah Love",
+      "pos": "RB",
+      "rank": 124,
+      "value": 3.3
+     }
+    ],
+    "value": 3.3
+   },
+   "Logan": {
+    "players": [
+     {
+      "name": "Quinshon Judkins",
+      "pos": "RB",
+      "rank": 99,
+      "value": 4.7
+     }
+    ],
+    "value": 4.7
+   }
+  },
+  "winner": null,
+  "margin": 1.4,
+  "grade": "EVEN"
+ },
+ {
+  "id": "8b16dee0-83f2-4fe5-a075-98cea6302ccc",
+  "date": "2026-12-02T15:27:30.494000+00:00",
+  "sides": {
+   "Noah": {
+    "players": [
+     {
+      "name": "Kyren Williams",
+      "pos": "RB",
+      "rank": 83,
+      "value": 7.1
+     }
+    ],
+    "value": 7.1
+   },
+   "John": {
+    "players": [
+     {
+      "name": "Garrett Wilson",
+      "pos": "WR",
+      "rank": 36,
+      "value": 20.1
+     }
+    ],
+    "value": 20.1
+   }
+  },
+  "winner": "John",
+  "margin": 13.0,
   "grade": "SLIGHT EDGE"
  }
 ]

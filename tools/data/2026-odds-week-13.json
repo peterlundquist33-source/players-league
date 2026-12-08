@@ -1,0 +1,341 @@
+{
+ "season": 2026,
+ "week": 13,
+ "next_week": 14,
+ "games_left": 6,
+ "sims": 10000,
+ "rows": [
+  {
+   "owner": "Adam",
+   "team": "Uncut Cokerr",
+   "record": "9-4",
+   "pf": 1747.3,
+   "playoff": 100.0,
+   "bye": 87.7,
+   "one": 87.7,
+   "dress": 0.0,
+   "avg_wins": 9.7,
+   "mean": 130.1,
+   "sd": 24.9
+  },
+  {
+   "owner": "Kaleb",
+   "team": "PA Dive Your Way",
+   "record": "9-4",
+   "pf": 1373.7,
+   "playoff": 100.0,
+   "bye": 12.3,
+   "one": 12.3,
+   "dress": 0.0,
+   "avg_wins": 9.4,
+   "mean": 108.1,
+   "sd": 20.7
+  },
+  {
+   "owner": "Leif",
+   "team": "Joey Lunchbox",
+   "record": "8-5",
+   "pf": 1454.4,
+   "playoff": 100.0,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 0.0,
+   "avg_wins": 8.6,
+   "mean": 112.9,
+   "sd": 28.7
+  },
+  {
+   "owner": "CJ",
+   "team": "Taylor Gang",
+   "record": "8-5",
+   "pf": 1478.2,
+   "playoff": 100.0,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 0.0,
+   "avg_wins": 8.3,
+   "mean": 114.3,
+   "sd": 19.8
+  },
+  {
+   "owner": "Christian",
+   "team": "The Aura Farm",
+   "record": "7-6",
+   "pf": 1670.4,
+   "playoff": 100.0,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 0.0,
+   "avg_wins": 7.7,
+   "mean": 125.6,
+   "sd": 16.7
+  },
+  {
+   "owner": "John",
+   "team": "RIPukachu",
+   "record": "7-6",
+   "pf": 1641.6,
+   "playoff": 100.0,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 0.0,
+   "avg_wins": 7.7,
+   "mean": 123.9,
+   "sd": 27.2
+  },
+  {
+   "owner": "Logan",
+   "team": "Runnin' Rezac",
+   "record": "6-7",
+   "pf": 1560.5,
+   "playoff": 55.2,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 0.0,
+   "avg_wins": 6.6,
+   "mean": 119.1,
+   "sd": 24.4
+  },
+  {
+   "owner": "Grant",
+   "team": "Amon that inhaler",
+   "record": "6-7",
+   "pf": 1498.3,
+   "playoff": 44.8,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 0.0,
+   "avg_wins": 6.4,
+   "mean": 115.5,
+   "sd": 20.0
+  },
+  {
+   "owner": "Peter",
+   "team": "The Basement Of KK",
+   "record": "6-7",
+   "pf": 1340.8,
+   "playoff": 0.0,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 0.0,
+   "avg_wins": 6.3,
+   "mean": 106.2,
+   "sd": 25.4
+  },
+  {
+   "owner": "Isaac",
+   "team": "A Slap in the Face",
+   "record": "5-8",
+   "pf": 1455.9,
+   "playoff": 0.0,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 0.0,
+   "avg_wins": 5.3,
+   "mean": 113.0,
+   "sd": 16.4
+  },
+  {
+   "owner": "Mitchell",
+   "team": "Finding Nico",
+   "record": "4-9",
+   "pf": 1538.5,
+   "playoff": 0.0,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 0.0,
+   "avg_wins": 4.6,
+   "mean": 117.8,
+   "sd": 27.7
+  },
+  {
+   "owner": "Noah",
+   "team": "Think I Heard A Bell",
+   "record": "3-10",
+   "pf": 1349.3,
+   "playoff": 0.0,
+   "bye": 0.0,
+   "one": 0.0,
+   "dress": 100.0,
+   "avg_wins": 3.4,
+   "mean": 106.7,
+   "sd": 22.1
+  }
+ ],
+ "leverage": [
+  {
+   "week": 14,
+   "home": "Adam",
+   "away": "Isaac",
+   "home_team": "Uncut Cokerr",
+   "away_team": "A Slap in the Face",
+   "sides": {
+    "Adam": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 100.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 100.0
+     }
+    },
+    "Isaac": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 0.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 0.0
+     }
+    }
+   }
+  },
+  {
+   "week": 14,
+   "home": "Logan",
+   "away": "Grant",
+   "home_team": "Runnin' Rezac",
+   "away_team": "Amon that inhaler",
+   "sides": {
+    "Logan": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 100.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 0.0
+     }
+    },
+    "Grant": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 100.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 0.0
+     }
+    }
+   }
+  },
+  {
+   "week": 14,
+   "home": "Christian",
+   "away": "CJ",
+   "home_team": "The Aura Farm",
+   "away_team": "Taylor Gang",
+   "sides": {
+    "Christian": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 100.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 100.0
+     }
+    },
+    "CJ": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 100.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 100.0
+     }
+    }
+   }
+  },
+  {
+   "week": 14,
+   "home": "Leif",
+   "away": "Kaleb",
+   "home_team": "Joey Lunchbox",
+   "away_team": "PA Dive Your Way",
+   "sides": {
+    "Leif": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 100.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 100.0
+     }
+    },
+    "Kaleb": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 100.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 100.0
+     }
+    }
+   }
+  },
+  {
+   "week": 14,
+   "home": "Mitchell",
+   "away": "Noah",
+   "home_team": "Finding Nico",
+   "away_team": "Think I Heard A Bell",
+   "sides": {
+    "Mitchell": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 0.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 0.0
+     }
+    },
+    "Noah": {
+     "win": {
+      "dress": 100.0,
+      "playoff": 0.0
+     },
+     "lose": {
+      "dress": 100.0,
+      "playoff": 0.0
+     }
+    }
+   }
+  },
+  {
+   "week": 14,
+   "home": "Peter",
+   "away": "John",
+   "home_team": "The Basement Of KK",
+   "away_team": "RIPukachu",
+   "sides": {
+    "Peter": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 0.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 0.0
+     }
+    },
+    "John": {
+     "win": {
+      "dress": 0.0,
+      "playoff": 100.0
+     },
+     "lose": {
+      "dress": 0.0,
+      "playoff": 100.0
+     }
+    }
+   }
+  }
+ ]
+}
