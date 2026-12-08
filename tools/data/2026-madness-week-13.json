@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T08:26:31",
+  "generated": "2026-12-08T06:01:35",
   "data": {
     "season": 2026,
     "week": 13,
@@ -112,76 +112,65 @@
           "owner": "John",
           "owner_full": "John Lundquist",
           "record": "7-5",
-          "actual": 0.0,
-          "projected": 98.8,
-          "optimal_proj": 118.3,
-          "win_prob": 0.53,
+          "actual": 84.96,
+          "projected": 85.0,
+          "optimal_proj": 109.9,
+          "win_prob": 0.0,
           "starters": [
             {
               "name": "Trey McBride",
               "slot": "TE",
               "pos": "TE",
               "pro": "ARI",
-              "proj": 15.0,
-              "actual": 0.0,
+              "proj": 15.3,
+              "actual": 13.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "D'Andre Swift",
               "slot": "FLEX",
               "pos": "RB",
               "pro": "CHI",
-              "proj": 14.5,
-              "actual": 0.0,
+              "proj": 14.0,
+              "actual": 3.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Caleb Williams",
               "slot": "QB",
               "pos": "QB",
               "pro": "CHI",
-              "proj": 15.5,
-              "actual": 0.0,
+              "proj": 14.4,
+              "actual": 21.16,
               "injury": "QUESTIONABLE",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Blake Corum",
               "slot": "RB",
               "pos": "RB",
               "pro": "LAR",
-              "proj": 15.4,
-              "actual": 0.0,
+              "proj": 15.3,
+              "actual": 13.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Jonah Coleman",
               "slot": "RB",
               "pos": "RB",
               "pro": "DEN",
-              "proj": 15.3,
-              "actual": 0.0,
+              "proj": 15.6,
+              "actual": 16.3,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "DeMario Douglas",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "NE",
-              "proj": 7.8,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tyler Bass",
@@ -189,32 +178,43 @@
               "pos": "K",
               "pro": "BUF",
               "proj": 11.5,
-              "actual": 0.0,
+              "actual": 7.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
-              "name": "Tee Higgins",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CIN",
-              "proj": 13.9,
-              "actual": 0.0,
-              "injury": "OUT",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Chargers D/ST",
+              "name": "Rams D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
-              "pro": "LAC",
-              "proj": 3.9,
-              "actual": 0.0,
+              "pro": "LAR",
+              "proj": 4.8,
+              "actual": 4.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Josh Cameron",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "JAX",
+              "proj": 10.2,
+              "actual": 3.5,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Cooper Kupp",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SEA",
+              "proj": 8.1,
+              "actual": 2.2,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ],
           "players": [
@@ -223,54 +223,44 @@
               "slot": "TE",
               "pos": "TE",
               "pro": "ARI",
-              "proj": 15.0,
-              "actual": 0.0,
+              "proj": 15.3,
+              "actual": 13.4,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Kyren Williams",
-              "slot": "BE",
-              "pos": "RB",
-              "pro": "LAR",
-              "proj": 16.1,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
-              "started": false
+              "done": true
             },
             {
               "name": "D'Andre Swift",
               "slot": "FLEX",
               "pos": "RB",
               "pro": "CHI",
-              "proj": 14.5,
-              "actual": 0.0,
+              "proj": 14.0,
+              "actual": 3.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Caleb Williams",
               "slot": "QB",
               "pos": "QB",
               "pro": "CHI",
-              "proj": 15.5,
-              "actual": 0.0,
+              "proj": 14.4,
+              "actual": 21.16,
               "injury": "QUESTIONABLE",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Blake Corum",
               "slot": "RB",
               "pos": "RB",
               "pro": "LAR",
-              "proj": 15.4,
-              "actual": 0.0,
+              "proj": 15.3,
+              "actual": 13.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Matthew Stafford",
@@ -278,8 +268,8 @@
               "pos": "QB",
               "pro": "LAR",
               "proj": 12.0,
-              "actual": 0.0,
-              "injury": "",
+              "actual": 10.24,
+              "injury": "QUESTIONABLE",
               "started": false
             },
             {
@@ -287,8 +277,8 @@
               "slot": "BE",
               "pos": "RB",
               "pro": "KC",
-              "proj": 6.9,
-              "actual": 0.0,
+              "proj": 7.0,
+              "actual": 6.0,
               "injury": "",
               "started": false
             },
@@ -297,22 +287,21 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "DEN",
-              "proj": 15.3,
-              "actual": 0.0,
+              "proj": 15.6,
+              "actual": 16.3,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "DeMario Douglas",
-              "slot": "WR",
+              "slot": "BE",
               "pos": "WR",
               "pro": "NE",
-              "proj": 7.8,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
+              "proj": 6.7,
+              "actual": 12.6,
+              "injury": "QUESTIONABLE",
+              "started": false
             },
             {
               "name": "Tyler Bass",
@@ -320,52 +309,41 @@
               "pos": "K",
               "pro": "BUF",
               "proj": 11.5,
-              "actual": 0.0,
+              "actual": 7.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Xavier Hutchinson",
               "slot": "BE",
               "pos": "WR",
               "pro": "HOU",
-              "proj": 6.5,
-              "actual": 0.0,
+              "proj": 7.7,
+              "actual": 12.3,
               "injury": "",
               "started": false
             },
             {
               "name": "Tee Higgins",
-              "slot": "WR",
+              "slot": "IR",
               "pos": "WR",
               "pro": "CIN",
-              "proj": 13.9,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Chargers D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "LAC",
-              "proj": 3.9,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
+              "started": false
             },
             {
               "name": "Rams D/ST",
-              "slot": "BE",
+              "slot": "D/ST",
               "pos": "D/ST",
               "pro": "LAR",
-              "proj": 4.9,
-              "actual": 0.0,
+              "proj": 4.8,
+              "actual": 4.0,
               "injury": "",
-              "started": false
+              "started": true,
+              "done": true
             },
             {
               "name": "Konata Mumpfield",
@@ -373,19 +351,51 @@
               "pos": "WR",
               "pro": "LAR",
               "proj": 8.3,
-              "actual": 0.0,
+              "actual": 6.3,
               "injury": "",
               "started": false
             },
             {
               "name": "Josh Cameron",
-              "slot": "BE",
+              "slot": "WR",
               "pos": "WR",
               "pro": "JAX",
-              "proj": 10.7,
+              "proj": 10.2,
+              "actual": 3.5,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Cam Ward",
+              "slot": "BE",
+              "pos": "QB",
+              "pro": "TEN",
+              "proj": 14.9,
+              "actual": 26.1,
+              "injury": "",
+              "started": false
+            },
+            {
+              "name": "Garrett Wilson",
+              "slot": "BE",
+              "pos": "WR",
+              "pro": "NYJ",
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "",
               "started": false
+            },
+            {
+              "name": "Cooper Kupp",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "SEA",
+              "proj": 8.1,
+              "actual": 2.2,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ]
         },
@@ -395,54 +405,65 @@
           "owner": "Adam",
           "owner_full": "Adam Stockwell",
           "record": "8-4",
-          "actual": 0.0,
-          "projected": 94.0,
-          "optimal_proj": 136.3,
-          "win_prob": 0.47,
+          "actual": 109.82,
+          "projected": 109.8,
+          "optimal_proj": 135.9,
+          "win_prob": 1.0,
           "starters": [
             {
               "name": "Jaxon Smith-Njigba",
               "slot": "WR",
               "pos": "WR",
               "pro": "SEA",
-              "proj": 24.8,
-              "actual": 0.0,
+              "proj": 24.9,
+              "actual": 5.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Kenneth Walker III",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "KC",
+              "proj": 18.4,
+              "actual": 19.0,
+              "injury": "",
+              "started": true,
+              "done": true
             },
             {
               "name": "Chris Olave",
-              "slot": "FLEX",
+              "slot": "WR",
               "pos": "WR",
               "pro": "NO",
-              "proj": 14.8,
-              "actual": 0.0,
+              "proj": 14.0,
+              "actual": 1.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Bucky Irving",
               "slot": "RB",
               "pos": "RB",
               "pro": "TB",
-              "proj": 23.0,
-              "actual": 0.0,
+              "proj": 22.3,
+              "actual": 20.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
-              "name": "Rome Odunze",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CHI",
-              "proj": 11.9,
-              "actual": 0.0,
+              "name": "Brock Purdy",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "SF",
+              "proj": 20.4,
+              "actual": 29.32,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Will Reichard",
@@ -450,51 +471,40 @@
               "pos": "K",
               "pro": "MIN",
               "proj": 10.2,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Jets D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "NYJ",
-              "proj": 0.0,
-              "actual": 0.0,
+              "actual": 13.7,
               "injury": "",
               "started": true,
               "done": true
             },
             {
-              "name": "Colston Loveland",
-              "slot": "TE",
-              "pos": "TE",
-              "pro": "CHI",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Dylan Sampson",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "CLE",
-              "proj": 9.4,
-              "actual": 0.0,
+              "name": "49ers D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "SF",
+              "proj": 6.8,
+              "actual": 7.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
-              "name": "Anthony Richardson Sr.",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "IND",
-              "proj": 0.0,
-              "actual": 0.0,
+              "name": "Greg Dulcich",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "MIA",
+              "proj": 7.3,
+              "actual": 4.0,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Ameer Abdullah",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "JAX",
+              "proj": 8.4,
+              "actual": 8.9,
               "injury": "",
               "started": true,
               "done": true
@@ -506,54 +516,54 @@
               "slot": "WR",
               "pos": "WR",
               "pro": "SEA",
-              "proj": 24.8,
-              "actual": 0.0,
+              "proj": 24.9,
+              "actual": 5.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Kenneth Walker III",
-              "slot": "IR",
+              "slot": "RB",
               "pos": "RB",
               "pro": "KC",
               "proj": 18.4,
-              "actual": 0.0,
+              "actual": 19.0,
               "injury": "",
-              "started": false
+              "started": true,
+              "done": true
             },
             {
               "name": "Chris Olave",
-              "slot": "FLEX",
+              "slot": "WR",
               "pos": "WR",
               "pro": "NO",
-              "proj": 14.8,
-              "actual": 0.0,
+              "proj": 14.0,
+              "actual": 1.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Bucky Irving",
               "slot": "RB",
               "pos": "RB",
               "pro": "TB",
-              "proj": 23.0,
-              "actual": 0.0,
+              "proj": 22.3,
+              "actual": 20.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Rome Odunze",
-              "slot": "WR",
+              "slot": "BE",
               "pos": "WR",
               "pro": "CHI",
-              "proj": 11.9,
-              "actual": 0.0,
+              "proj": 11.3,
+              "actual": 29.9,
               "injury": "",
-              "started": true,
-              "done": false
+              "started": false
             },
             {
               "name": "Rico Dowdle",
@@ -561,17 +571,7 @@
               "pos": "RB",
               "pro": "PIT",
               "proj": 7.8,
-              "actual": 0.0,
-              "injury": "",
-              "started": false
-            },
-            {
-              "name": "Kenny Gainwell",
-              "slot": "BE",
-              "pos": "RB",
-              "pro": "TB",
-              "proj": 9.9,
-              "actual": 0.0,
+              "actual": 0.3,
               "injury": "QUESTIONABLE",
               "started": false
             },
@@ -580,20 +580,21 @@
               "slot": "BE",
               "pos": "WR",
               "pro": "CAR",
-              "proj": 9.2,
-              "actual": 0.0,
+              "proj": 11.6,
+              "actual": 2.0,
               "injury": "",
               "started": false
             },
             {
               "name": "Brock Purdy",
-              "slot": "BE",
+              "slot": "QB",
               "pos": "QB",
               "pro": "SF",
               "proj": 20.4,
-              "actual": 0.0,
-              "injury": "OUT",
-              "started": false
+              "actual": 29.32,
+              "injury": "",
+              "started": true,
+              "done": true
             },
             {
               "name": "Will Reichard",
@@ -601,42 +602,31 @@
               "pos": "K",
               "pro": "MIN",
               "proj": 10.2,
-              "actual": 0.0,
+              "actual": 13.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "49ers D/ST",
-              "slot": "BE",
+              "slot": "D/ST",
               "pos": "D/ST",
               "pro": "SF",
               "proj": 6.8,
-              "actual": 0.0,
-              "injury": "",
-              "started": false
-            },
-            {
-              "name": "Jets D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "NYJ",
-              "proj": 0.0,
-              "actual": 0.0,
+              "actual": 7.0,
               "injury": "",
               "started": true,
               "done": true
             },
             {
               "name": "Colston Loveland",
-              "slot": "TE",
+              "slot": "IR",
               "pos": "TE",
               "pro": "CHI",
               "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT",
-              "started": true,
-              "done": false
+              "started": false
             },
             {
               "name": "Mike Washington Jr.",
@@ -650,167 +640,73 @@
             },
             {
               "name": "Dylan Sampson",
-              "slot": "RB",
+              "slot": "BE",
               "pos": "RB",
               "pro": "CLE",
-              "proj": 9.4,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Pat Freiermuth",
-              "slot": "BE",
-              "pos": "TE",
-              "pro": "PIT",
-              "proj": 6.0,
-              "actual": 0.0,
+              "proj": 9.1,
+              "actual": 10.1,
               "injury": "",
               "started": false
             },
             {
               "name": "Anthony Richardson Sr.",
-              "slot": "QB",
+              "slot": "BE",
               "pos": "QB",
               "pro": "IND",
               "proj": 0.0,
               "actual": 0.0,
+              "injury": "",
+              "started": false
+            },
+            {
+              "name": "Greg Dulcich",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "MIA",
+              "proj": 7.3,
+              "actual": 4.0,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Sean Tucker",
+              "slot": "BE",
+              "pos": "RB",
+              "pro": "TB",
+              "proj": 7.5,
+              "actual": 0.0,
+              "injury": "",
+              "started": false
+            },
+            {
+              "name": "Ameer Abdullah",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "JAX",
+              "proj": 8.4,
+              "actual": 8.9,
               "injury": "",
               "started": true,
               "done": true
             }
           ]
         },
-        "played": false,
-        "margin": null,
-        "winner": null,
+        "played": true,
+        "margin": 24.9,
+        "winner": "Adam",
         "madness": {
-          "final": false,
-          "away_pending": [
-            {
-              "name": "Jaxon Smith-Njigba",
-              "pos": "WR",
-              "pro": "SEA",
-              "proj": 24.8,
-              "state": "pre"
-            },
-            {
-              "name": "Chris Olave",
-              "pos": "WR",
-              "pro": "NO",
-              "proj": 14.8,
-              "state": "pre"
-            },
-            {
-              "name": "Bucky Irving",
-              "pos": "RB",
-              "pro": "TB",
-              "proj": 23.0,
-              "state": "pre"
-            },
-            {
-              "name": "Rome Odunze",
-              "pos": "WR",
-              "pro": "CHI",
-              "proj": 11.9,
-              "state": "pre"
-            },
-            {
-              "name": "Will Reichard",
-              "pos": "K",
-              "pro": "MIN",
-              "proj": 10.2,
-              "state": "pre"
-            },
-            {
-              "name": "Colston Loveland",
-              "pos": "TE",
-              "pro": "CHI",
-              "proj": 0.0,
-              "state": "pre"
-            },
-            {
-              "name": "Dylan Sampson",
-              "pos": "RB",
-              "pro": "CLE",
-              "proj": 9.4,
-              "state": "pre"
-            }
-          ],
-          "home_pending": [
-            {
-              "name": "Trey McBride",
-              "pos": "TE",
-              "pro": "ARI",
-              "proj": 15.0,
-              "state": "pre"
-            },
-            {
-              "name": "D'Andre Swift",
-              "pos": "RB",
-              "pro": "CHI",
-              "proj": 14.5,
-              "state": "pre"
-            },
-            {
-              "name": "Caleb Williams",
-              "pos": "QB",
-              "pro": "CHI",
-              "proj": 15.5,
-              "state": "pre"
-            },
-            {
-              "name": "Blake Corum",
-              "pos": "RB",
-              "pro": "LAR",
-              "proj": 15.4,
-              "state": "pre"
-            },
-            {
-              "name": "Jonah Coleman",
-              "pos": "RB",
-              "pro": "DEN",
-              "proj": 15.3,
-              "state": "pre"
-            },
-            {
-              "name": "DeMario Douglas",
-              "pos": "WR",
-              "pro": "NE",
-              "proj": 7.8,
-              "state": "pre"
-            },
-            {
-              "name": "Tyler Bass",
-              "pos": "K",
-              "pro": "BUF",
-              "proj": 11.5,
-              "state": "pre"
-            },
-            {
-              "name": "Tee Higgins",
-              "pos": "WR",
-              "pro": "CIN",
-              "proj": 13.9,
-              "state": "pre"
-            },
-            {
-              "name": "Chargers D/ST",
-              "pos": "D/ST",
-              "pro": "LAC",
-              "proj": 3.9,
-              "state": "pre"
-            }
-          ],
-          "away_win": 47,
-          "home_win": 53,
+          "final": true,
+          "away_pending": [],
+          "home_pending": [],
+          "away_win": 100,
+          "home_win": 0,
           "source": "espn",
-          "away_expected": 94.1,
-          "home_expected": 112.8,
+          "away_expected": 109.8,
+          "home_expected": 85.0,
           "leader": "Adam",
           "trailer": "John",
-          "deficit": 0.0
+          "deficit": 24.9
         }
       },
       {
@@ -820,98 +716,87 @@
           "owner": "Isaac",
           "owner_full": "Isaac Douglas",
           "record": "5-7",
-          "actual": 0.0,
-          "projected": 111.5,
-          "optimal_proj": 113.2,
-          "win_prob": 0.53,
+          "actual": 115.32,
+          "projected": 115.3,
+          "optimal_proj": 119.0,
+          "win_prob": 0.0,
           "starters": [
             {
               "name": "Ja'Marr Chase",
               "slot": "WR",
               "pos": "WR",
               "pro": "CIN",
-              "proj": 21.3,
-              "actual": 0.0,
+              "proj": 20.5,
+              "actual": 29.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Javonte Williams",
               "slot": "RB",
               "pos": "RB",
               "pro": "DAL",
-              "proj": 14.8,
-              "actual": 0.0,
+              "proj": 14.9,
+              "actual": 7.6,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Malik Nabers",
               "slot": "WR",
               "pos": "WR",
               "pro": "NYG",
-              "proj": 16.1,
-              "actual": 0.0,
+              "proj": 15.5,
+              "actual": 4.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
-              "name": "Cam Skattebo",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "NYG",
-              "proj": 11.3,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
+              "name": "Jakobi Meyers",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "JAX",
+              "proj": 12.5,
+              "actual": 17.3,
+              "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "T.J. Hockenson",
               "slot": "TE",
               "pos": "TE",
               "pro": "MIN",
-              "proj": 12.0,
-              "actual": 0.0,
+              "proj": 12.1,
+              "actual": 10.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "C.J. Stroud",
               "slot": "QB",
               "pos": "QB",
               "pro": "HOU",
-              "proj": 16.1,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Matt Gay",
-              "slot": "K",
-              "pos": "K",
-              "pro": "LV",
-              "proj": 0.0,
-              "actual": 0.0,
+              "proj": 15.2,
+              "actual": 11.82,
               "injury": "",
               "started": true,
               "done": true
             },
             {
               "name": "Saquon Barkley",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "PHI",
               "proj": 12.8,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
+              "actual": 23.8,
+              "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Bengals D/ST",
@@ -919,10 +804,21 @@
               "pos": "D/ST",
               "pro": "CIN",
               "proj": 7.0,
-              "actual": 0.0,
+              "actual": 3.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Chris Boswell",
+              "slot": "K",
+              "pos": "K",
+              "pro": "PIT",
+              "proj": 8.5,
+              "actual": 7.1,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ],
           "players": [
@@ -931,62 +827,62 @@
               "slot": "WR",
               "pos": "WR",
               "pro": "CIN",
-              "proj": 21.3,
-              "actual": 0.0,
+              "proj": 20.5,
+              "actual": 29.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Javonte Williams",
               "slot": "RB",
               "pos": "RB",
               "pro": "DAL",
-              "proj": 14.8,
-              "actual": 0.0,
+              "proj": 14.9,
+              "actual": 7.6,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Malik Nabers",
               "slot": "WR",
               "pos": "WR",
               "pro": "NYG",
-              "proj": 16.1,
-              "actual": 0.0,
+              "proj": 15.5,
+              "actual": 4.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Cam Skattebo",
-              "slot": "RB",
+              "slot": "BE",
               "pos": "RB",
               "pro": "NYG",
-              "proj": 11.3,
+              "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE",
-              "started": true,
-              "done": false
+              "injury": "OUT",
+              "started": false
             },
             {
               "name": "Jakobi Meyers",
-              "slot": "BE",
+              "slot": "FLEX",
               "pos": "WR",
               "pro": "JAX",
-              "proj": 13.1,
-              "actual": 0.0,
+              "proj": 12.5,
+              "actual": 17.3,
               "injury": "",
-              "started": false
+              "started": true,
+              "done": true
             },
             {
               "name": "Bo Nix",
               "slot": "BE",
               "pos": "QB",
               "pro": "DEN",
-              "proj": 15.2,
-              "actual": 0.0,
+              "proj": 15.1,
+              "actual": 22.42,
               "injury": "",
               "started": false
             },
@@ -995,19 +891,19 @@
               "slot": "TE",
               "pos": "TE",
               "pro": "MIN",
-              "proj": 12.0,
-              "actual": 0.0,
+              "proj": 12.1,
+              "actual": 10.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Dalton Kincaid",
               "slot": "BE",
               "pos": "TE",
               "pro": "BUF",
-              "proj": 8.0,
-              "actual": 0.0,
+              "proj": 8.1,
+              "actual": 14.1,
               "injury": "",
               "started": false
             },
@@ -1016,19 +912,8 @@
               "slot": "QB",
               "pos": "QB",
               "pro": "HOU",
-              "proj": 16.1,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Matt Gay",
-              "slot": "K",
-              "pos": "K",
-              "pro": "LV",
-              "proj": 0.0,
-              "actual": 0.0,
+              "proj": 15.2,
+              "actual": 11.82,
               "injury": "",
               "started": true,
               "done": true
@@ -1037,30 +922,30 @@
               "name": "J.K. Dobbins",
               "slot": "BE",
               "pos": "RB",
-              "pro": "DEN",
-              "proj": 2.5,
+              "pro": "JAX",
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "",
               "started": false
             },
             {
               "name": "Saquon Barkley",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "PHI",
               "proj": 12.8,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
+              "actual": 23.8,
+              "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Ryan Flournoy",
               "slot": "BE",
               "pos": "WR",
               "pro": "DAL",
-              "proj": 6.4,
-              "actual": 0.0,
+              "proj": 7.0,
+              "actual": 7.3,
               "injury": "",
               "started": false
             },
@@ -1079,8 +964,8 @@
               "slot": "BE",
               "pos": "WR",
               "pro": "PIT",
-              "proj": 6.4,
-              "actual": 0.0,
+              "proj": 6.1,
+              "actual": 4.1,
               "injury": "",
               "started": false
             },
@@ -1090,10 +975,21 @@
               "pos": "D/ST",
               "pro": "CIN",
               "proj": 7.0,
-              "actual": 0.0,
+              "actual": 3.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Chris Boswell",
+              "slot": "K",
+              "pos": "K",
+              "pro": "PIT",
+              "proj": 8.5,
+              "actual": 7.1,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ]
         },
@@ -1103,21 +999,21 @@
           "owner": "Logan",
           "owner_full": "logan rezac",
           "record": "5-7",
-          "actual": 0.0,
-          "projected": 106.3,
-          "optimal_proj": 120.0,
-          "win_prob": 0.47,
+          "actual": 149.64,
+          "projected": 149.6,
+          "optimal_proj": 119.1,
+          "win_prob": 1.0,
           "starters": [
             {
               "name": "Justin Jefferson",
               "slot": "WR",
               "pos": "WR",
               "pro": "MIN",
-              "proj": 18.2,
-              "actual": 0.0,
+              "proj": 18.3,
+              "actual": 40.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tetairoa McMillan",
@@ -1125,87 +1021,87 @@
               "pos": "WR",
               "pro": "CAR",
               "proj": 13.7,
-              "actual": 0.0,
+              "actual": 22.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Luther Burden III",
               "slot": "FLEX",
               "pos": "WR",
               "pro": "CHI",
-              "proj": 12.4,
-              "actual": 0.0,
+              "proj": 11.7,
+              "actual": 8.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Isaiah Likely",
               "slot": "TE",
               "pos": "TE",
               "pro": "NYG",
-              "proj": 10.7,
-              "actual": 0.0,
+              "proj": 11.2,
+              "actual": 18.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Zach Charbonnet",
               "slot": "RB",
               "pos": "RB",
               "pro": "SEA",
-              "proj": 15.9,
-              "actual": 0.0,
+              "proj": 16.1,
+              "actual": 26.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Joe Burrow",
               "slot": "QB",
               "pos": "QB",
               "pro": "CIN",
-              "proj": 20.5,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Chiefs D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "KC",
-              "proj": 4.8,
-              "actual": 0.0,
+              "proj": 19.1,
+              "actual": 10.24,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Chase McLaughlin",
               "slot": "K",
               "pos": "K",
               "pro": "TB",
-              "proj": 10.1,
-              "actual": 0.0,
+              "proj": 9.5,
+              "actual": 11.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Josh Jacobs",
               "slot": "RB",
               "pos": "RB",
               "pro": "GB",
-              "proj": 13.5,
-              "actual": 0.0,
-              "injury": "OUT",
+              "proj": 13.6,
+              "actual": 10.7,
+              "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Commanders D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "WSH",
+              "proj": 4.9,
+              "actual": 0.0,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ],
           "players": [
@@ -1214,21 +1110,11 @@
               "slot": "WR",
               "pos": "WR",
               "pro": "MIN",
-              "proj": 18.2,
-              "actual": 0.0,
+              "proj": 18.3,
+              "actual": 40.9,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Jeremiyah Love",
-              "slot": "IR",
-              "pos": "RB",
-              "pro": "ARI",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "INJURY_RESERVE",
-              "started": false
+              "done": true
             },
             {
               "name": "Tetairoa McMillan",
@@ -1236,40 +1122,40 @@
               "pos": "WR",
               "pro": "CAR",
               "proj": 13.7,
-              "actual": 0.0,
+              "actual": 22.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Luther Burden III",
               "slot": "FLEX",
               "pos": "WR",
               "pro": "CHI",
-              "proj": 12.4,
-              "actual": 0.0,
+              "proj": 11.7,
+              "actual": 8.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Isaiah Likely",
               "slot": "TE",
               "pos": "TE",
               "pro": "NYG",
-              "proj": 10.7,
-              "actual": 0.0,
+              "proj": 11.2,
+              "actual": 18.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tyler Allgeier",
               "slot": "BE",
               "pos": "RB",
               "pro": "ARI",
-              "proj": 8.9,
-              "actual": 0.0,
+              "proj": 12.6,
+              "actual": 21.8,
               "injury": "",
               "started": false
             },
@@ -1288,82 +1174,51 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "SEA",
-              "proj": 15.9,
-              "actual": 0.0,
+              "proj": 16.1,
+              "actual": 26.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Joe Burrow",
               "slot": "QB",
               "pos": "QB",
               "pro": "CIN",
-              "proj": 20.5,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Germie Bernard",
-              "slot": "BE",
-              "pos": "WR",
-              "pro": "PIT",
-              "proj": 7.0,
-              "actual": 0.0,
+              "proj": 19.1,
+              "actual": 10.24,
               "injury": "",
-              "started": false
+              "started": true,
+              "done": true
             },
             {
               "name": "Chiefs D/ST",
-              "slot": "D/ST",
+              "slot": "BE",
               "pos": "D/ST",
               "pro": "KC",
-              "proj": 4.8,
-              "actual": 0.0,
+              "proj": 4.7,
+              "actual": 8.0,
               "injury": "",
-              "started": true,
-              "done": false
+              "started": false
             },
             {
               "name": "Chase McLaughlin",
               "slot": "K",
               "pos": "K",
               "pro": "TB",
-              "proj": 10.1,
-              "actual": 0.0,
+              "proj": 9.5,
+              "actual": 11.7,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Giants D/ST",
-              "slot": "BE",
-              "pos": "D/ST",
-              "pro": "NYG",
-              "proj": 3.3,
-              "actual": 0.0,
-              "injury": "",
-              "started": false
+              "done": true
             },
             {
               "name": "Jacory Croskey-Merritt",
               "slot": "BE",
               "pos": "RB",
               "pro": "WSH",
-              "proj": 12.6,
-              "actual": 0.0,
-              "injury": "",
-              "started": false
-            },
-            {
-              "name": "Austin Ekeler",
-              "slot": "BE",
-              "pos": "RB",
-              "pro": "WSH",
-              "proj": 9.4,
-              "actual": 0.0,
+              "proj": 12.7,
+              "actual": 11.9,
               "injury": "",
               "started": false
             },
@@ -1372,160 +1227,70 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "GB",
-              "proj": 13.5,
-              "actual": 0.0,
-              "injury": "OUT",
+              "proj": 13.6,
+              "actual": 10.7,
+              "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Chimere Dike",
               "slot": "BE",
               "pos": "WR",
               "pro": "TEN",
-              "proj": 9.7,
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "INJURY_RESERVE",
+              "started": false
+            },
+            {
+              "name": "Quinshon Judkins",
+              "slot": "BE",
+              "pos": "RB",
+              "pro": "CLE",
+              "proj": 11.5,
+              "actual": 10.4,
+              "injury": "",
+              "started": false
+            },
+            {
+              "name": "Sam Roush",
+              "slot": "BE",
+              "pos": "TE",
+              "pro": "CHI",
+              "proj": 6.2,
               "actual": 0.0,
               "injury": "",
               "started": false
+            },
+            {
+              "name": "Commanders D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "WSH",
+              "proj": 4.9,
+              "actual": 0.0,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ]
         },
-        "played": false,
-        "margin": null,
-        "winner": null,
+        "played": true,
+        "margin": 34.3,
+        "winner": "Logan",
         "madness": {
-          "final": false,
-          "away_pending": [
-            {
-              "name": "Justin Jefferson",
-              "pos": "WR",
-              "pro": "MIN",
-              "proj": 18.2,
-              "state": "pre"
-            },
-            {
-              "name": "Tetairoa McMillan",
-              "pos": "WR",
-              "pro": "CAR",
-              "proj": 13.7,
-              "state": "pre"
-            },
-            {
-              "name": "Luther Burden III",
-              "pos": "WR",
-              "pro": "CHI",
-              "proj": 12.4,
-              "state": "pre"
-            },
-            {
-              "name": "Isaiah Likely",
-              "pos": "TE",
-              "pro": "NYG",
-              "proj": 10.7,
-              "state": "pre"
-            },
-            {
-              "name": "Zach Charbonnet",
-              "pos": "RB",
-              "pro": "SEA",
-              "proj": 15.9,
-              "state": "pre"
-            },
-            {
-              "name": "Joe Burrow",
-              "pos": "QB",
-              "pro": "CIN",
-              "proj": 20.5,
-              "state": "pre"
-            },
-            {
-              "name": "Chiefs D/ST",
-              "pos": "D/ST",
-              "pro": "KC",
-              "proj": 4.8,
-              "state": "pre"
-            },
-            {
-              "name": "Chase McLaughlin",
-              "pos": "K",
-              "pro": "TB",
-              "proj": 10.1,
-              "state": "pre"
-            },
-            {
-              "name": "Josh Jacobs",
-              "pos": "RB",
-              "pro": "GB",
-              "proj": 13.5,
-              "state": "pre"
-            }
-          ],
-          "home_pending": [
-            {
-              "name": "Ja'Marr Chase",
-              "pos": "WR",
-              "pro": "CIN",
-              "proj": 21.3,
-              "state": "pre"
-            },
-            {
-              "name": "Javonte Williams",
-              "pos": "RB",
-              "pro": "DAL",
-              "proj": 14.8,
-              "state": "pre"
-            },
-            {
-              "name": "Malik Nabers",
-              "pos": "WR",
-              "pro": "NYG",
-              "proj": 16.1,
-              "state": "pre"
-            },
-            {
-              "name": "Cam Skattebo",
-              "pos": "RB",
-              "pro": "NYG",
-              "proj": 11.3,
-              "state": "pre"
-            },
-            {
-              "name": "T.J. Hockenson",
-              "pos": "TE",
-              "pro": "MIN",
-              "proj": 12.0,
-              "state": "pre"
-            },
-            {
-              "name": "C.J. Stroud",
-              "pos": "QB",
-              "pro": "HOU",
-              "proj": 16.1,
-              "state": "pre"
-            },
-            {
-              "name": "Saquon Barkley",
-              "pos": "RB",
-              "pro": "PHI",
-              "proj": 12.8,
-              "state": "pre"
-            },
-            {
-              "name": "Bengals D/ST",
-              "pos": "D/ST",
-              "pro": "CIN",
-              "proj": 7.0,
-              "state": "pre"
-            }
-          ],
-          "away_win": 47,
-          "home_win": 53,
+          "final": true,
+          "away_pending": [],
+          "home_pending": [],
+          "away_win": 100,
+          "home_win": 0,
           "source": "espn",
-          "away_expected": 119.8,
-          "home_expected": 111.4,
+          "away_expected": 149.6,
+          "home_expected": 115.3,
           "leader": "Logan",
           "trailer": "Isaac",
-          "deficit": 0.0
+          "deficit": 34.3
         }
       },
       {
@@ -1535,10 +1300,10 @@
           "owner": "Grant",
           "owner_full": "Grant Sawyer",
           "record": "6-6",
-          "actual": 0.0,
-          "projected": 117.1,
-          "optimal_proj": 117.2,
-          "win_prob": 0.47,
+          "actual": 84.8,
+          "projected": 84.8,
+          "optimal_proj": 114.9,
+          "win_prob": 0.0,
           "starters": [
             {
               "name": "Amon-Ra St. Brown",
@@ -1546,54 +1311,43 @@
               "pos": "WR",
               "pro": "DET",
               "proj": 18.7,
-              "actual": 0.0,
+              "actual": 12.1,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Omarion Hampton",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "LAC",
-              "proj": 11.6,
-              "actual": 0.0,
+              "proj": 14.1,
+              "actual": 4.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Christian Watson",
               "slot": "WR",
               "pos": "WR",
               "pro": "GB",
-              "proj": 14.1,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
+              "proj": 14.7,
+              "actual": 20.3,
+              "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tony Pollard",
               "slot": "RB",
               "pos": "RB",
               "pro": "TEN",
-              "proj": 17.2,
-              "actual": 0.0,
+              "proj": 16.9,
+              "actual": 11.7,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Quinshon Judkins",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "CLE",
-              "proj": 11.4,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Patrick Mahomes",
@@ -1601,43 +1355,54 @@
               "pos": "QB",
               "pro": "KC",
               "proj": 14.6,
-              "actual": 0.0,
+              "actual": 13.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Cam Little",
               "slot": "K",
               "pos": "K",
               "pro": "JAX",
-              "proj": 11.9,
-              "actual": 0.0,
+              "proj": 10.4,
+              "actual": 3.3,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Chig Okonkwo",
               "slot": "TE",
               "pos": "TE",
               "pro": "WSH",
-              "proj": 9.6,
-              "actual": 0.0,
+              "proj": 8.9,
+              "actual": 3.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Buccaneers D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "TB",
-              "proj": 8.1,
-              "actual": 0.0,
+              "proj": 7.1,
+              "actual": 11.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Makai Lemon",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "PHI",
+              "proj": 7.9,
+              "actual": 5.1,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ],
           "players": [
@@ -1647,21 +1412,21 @@
               "pos": "WR",
               "pro": "DET",
               "proj": 18.7,
-              "actual": 0.0,
+              "actual": 12.1,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Omarion Hampton",
-              "slot": "FLEX",
+              "slot": "RB",
               "pos": "RB",
               "pro": "LAC",
-              "proj": 11.6,
-              "actual": 0.0,
+              "proj": 14.1,
+              "actual": 4.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Zay Flowers",
@@ -1674,76 +1439,35 @@
               "started": false
             },
             {
-              "name": "Jadarian Price",
-              "slot": "BE",
-              "pos": "RB",
-              "pro": "SEA",
-              "proj": 10.2,
-              "actual": 0.0,
-              "injury": "",
-              "started": false
-            },
-            {
               "name": "Christian Watson",
               "slot": "WR",
               "pos": "WR",
               "pro": "GB",
-              "proj": 14.1,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
+              "proj": 14.7,
+              "actual": 20.3,
+              "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tony Pollard",
               "slot": "RB",
               "pos": "RB",
               "pro": "TEN",
-              "proj": 17.2,
-              "actual": 0.0,
+              "proj": 16.9,
+              "actual": 11.7,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Dallas Goedert",
-              "slot": "BE",
-              "pos": "TE",
-              "pro": "PHI",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
-              "started": false
-            },
-            {
-              "name": "Quinshon Judkins",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "CLE",
-              "proj": 11.4,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Brenton Strange",
               "slot": "BE",
               "pos": "TE",
               "pro": "JAX",
-              "proj": 8.9,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
-              "started": false
-            },
-            {
-              "name": "Terrance Ferguson",
-              "slot": "IR",
-              "pos": "TE",
-              "pro": "LAR",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "INJURY_RESERVE",
+              "injury": "OUT",
               "started": false
             },
             {
@@ -1752,10 +1476,10 @@
               "pos": "QB",
               "pro": "KC",
               "proj": 14.6,
-              "actual": 0.0,
+              "actual": 13.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Caleb Douglas",
@@ -1763,7 +1487,7 @@
               "pos": "WR",
               "pro": "MIA",
               "proj": 9.5,
-              "actual": 0.0,
+              "actual": 11.0,
               "injury": "",
               "started": false
             },
@@ -1772,11 +1496,11 @@
               "slot": "K",
               "pos": "K",
               "pro": "JAX",
-              "proj": 11.9,
-              "actual": 0.0,
+              "proj": 10.4,
+              "actual": 3.3,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Bears D/ST",
@@ -1784,7 +1508,7 @@
               "pos": "D/ST",
               "pro": "CHI",
               "proj": 3.5,
-              "actual": 0.0,
+              "actual": 15.0,
               "injury": "",
               "started": false
             },
@@ -1793,22 +1517,22 @@
               "slot": "TE",
               "pos": "TE",
               "pro": "WSH",
-              "proj": 9.6,
-              "actual": 0.0,
+              "proj": 8.9,
+              "actual": 3.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Buccaneers D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "TB",
-              "proj": 8.1,
-              "actual": 0.0,
+              "proj": 7.1,
+              "actual": 11.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Will Shipley",
@@ -1816,7 +1540,48 @@
               "pos": "RB",
               "pro": "PHI",
               "proj": 5.2,
+              "actual": 3.1,
+              "injury": "",
+              "started": false
+            },
+            {
+              "name": "Jeremiyah Love",
+              "slot": "IR",
+              "pos": "RB",
+              "pro": "ARI",
+              "proj": 0.0,
               "actual": 0.0,
+              "injury": "INJURY_RESERVE",
+              "started": false
+            },
+            {
+              "name": "Makai Lemon",
+              "slot": "FLEX",
+              "pos": "WR",
+              "pro": "PHI",
+              "proj": 7.9,
+              "actual": 5.1,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Rashid Shaheed",
+              "slot": "BE",
+              "pos": "WR",
+              "pro": "SEA",
+              "proj": 7.1,
+              "actual": 4.2,
+              "injury": "",
+              "started": false
+            },
+            {
+              "name": "Emanuel Wilson",
+              "slot": "BE",
+              "pos": "RB",
+              "pro": "SEA",
+              "proj": 8.8,
+              "actual": 11.2,
               "injury": "",
               "started": false
             }
@@ -1828,43 +1593,43 @@
           "owner": "Christian",
           "owner_full": "Christian Massett",
           "record": "6-6",
-          "actual": 0.0,
-          "projected": 123.7,
-          "optimal_proj": 127.6,
-          "win_prob": 0.53,
+          "actual": 111.46,
+          "projected": 111.5,
+          "optimal_proj": 125.2,
+          "win_prob": 1.0,
           "starters": [
             {
               "name": "CeeDee Lamb",
               "slot": "WR",
               "pos": "WR",
               "pro": "DAL",
-              "proj": 20.3,
-              "actual": 0.0,
+              "proj": 20.4,
+              "actual": 20.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Chase Brown",
               "slot": "RB",
               "pos": "RB",
               "pro": "CIN",
-              "proj": 13.4,
-              "actual": 0.0,
+              "proj": 13.3,
+              "actual": 10.3,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Travis Etienne Jr.",
               "slot": "RB",
               "pos": "RB",
               "pro": "NO",
-              "proj": 13.3,
-              "actual": 0.0,
+              "proj": 13.0,
+              "actual": 13.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "DeVonta Smith",
@@ -1872,10 +1637,10 @@
               "pos": "WR",
               "pro": "PHI",
               "proj": 16.7,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
+              "actual": 16.0,
+              "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Jameson Williams",
@@ -1883,32 +1648,21 @@
               "pos": "WR",
               "pro": "DET",
               "proj": 12.8,
-              "actual": 0.0,
+              "actual": 3.4,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Trevor Lawrence",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "JAX",
-              "proj": 18.4,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "George Kittle",
               "slot": "TE",
               "pos": "TE",
               "pro": "SF",
-              "proj": 13.7,
-              "actual": 0.0,
+              "proj": 14.0,
+              "actual": 14.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Brandon Aubrey",
@@ -1916,21 +1670,32 @@
               "pos": "K",
               "pro": "DAL",
               "proj": 10.4,
-              "actual": 0.0,
+              "actual": 3.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
-              "name": "Commanders D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "WSH",
-              "proj": 4.7,
-              "actual": 0.0,
+              "name": "Jordan Love",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "GB",
+              "proj": 16.5,
+              "actual": 23.76,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Bills D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "BUF",
+              "proj": 7.4,
+              "actual": 5.0,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ],
           "players": [
@@ -1939,33 +1704,33 @@
               "slot": "WR",
               "pos": "WR",
               "pro": "DAL",
-              "proj": 20.3,
-              "actual": 0.0,
+              "proj": 20.4,
+              "actual": 20.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Chase Brown",
               "slot": "RB",
               "pos": "RB",
               "pro": "CIN",
-              "proj": 13.4,
-              "actual": 0.0,
+              "proj": 13.3,
+              "actual": 10.3,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Travis Etienne Jr.",
               "slot": "RB",
               "pos": "RB",
               "pro": "NO",
-              "proj": 13.3,
-              "actual": 0.0,
+              "proj": 13.0,
+              "actual": 13.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "DeVonta Smith",
@@ -1973,17 +1738,17 @@
               "pos": "WR",
               "pro": "PHI",
               "proj": 16.7,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
+              "actual": 16.0,
+              "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Bhayshul Tuten",
               "slot": "BE",
               "pos": "RB",
               "pro": "JAX",
-              "proj": 16.7,
+              "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT",
               "started": false
@@ -1994,41 +1759,40 @@
               "pos": "WR",
               "pro": "DET",
               "proj": 12.8,
-              "actual": 0.0,
+              "actual": 3.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Trevor Lawrence",
-              "slot": "QB",
+              "slot": "BE",
               "pos": "QB",
               "pro": "JAX",
-              "proj": 18.4,
-              "actual": 0.0,
+              "proj": 17.2,
+              "actual": 10.56,
               "injury": "",
-              "started": true,
-              "done": false
+              "started": false
             },
             {
               "name": "George Kittle",
               "slot": "TE",
               "pos": "TE",
               "pro": "SF",
-              "proj": 13.7,
-              "actual": 0.0,
+              "proj": 14.0,
+              "actual": 14.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Deebo Samuel Sr.",
               "slot": "BE",
               "pos": "WR",
               "pro": "SF",
-              "proj": 12.4,
+              "proj": 0.0,
               "actual": 0.0,
-              "injury": "QUESTIONABLE",
+              "injury": "OUT",
               "started": false
             },
             {
@@ -2036,8 +1800,8 @@
               "slot": "BE",
               "pos": "RB",
               "pro": "MIN",
-              "proj": 10.6,
-              "actual": 0.0,
+              "proj": 11.0,
+              "actual": 16.8,
               "injury": "",
               "started": false
             },
@@ -2046,8 +1810,8 @@
               "slot": "BE",
               "pos": "WR",
               "pro": "BUF",
-              "proj": 10.4,
-              "actual": 0.0,
+              "proj": 10.5,
+              "actual": 20.0,
               "injury": "",
               "started": false
             },
@@ -2057,10 +1821,10 @@
               "pos": "K",
               "pro": "DAL",
               "proj": 10.4,
-              "actual": 0.0,
+              "actual": 3.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Seahawks D/ST",
@@ -2068,186 +1832,59 @@
               "pos": "D/ST",
               "pro": "SEA",
               "proj": 4.7,
-              "actual": 0.0,
+              "actual": 13.0,
               "injury": "",
               "started": false
             },
             {
               "name": "Jordan Love",
-              "slot": "BE",
+              "slot": "QB",
               "pos": "QB",
               "pro": "GB",
-              "proj": 16.6,
-              "actual": 0.0,
+              "proj": 16.5,
+              "actual": 23.76,
               "injury": "",
-              "started": false
+              "started": true,
+              "done": true
             },
             {
               "name": "Alvin Kamara",
               "slot": "BE",
               "pos": "RB",
               "pro": "NO",
-              "proj": 4.2,
-              "actual": 0.0,
+              "proj": 4.1,
+              "actual": 1.5,
               "injury": "",
               "started": false
             },
             {
-              "name": "Commanders D/ST",
+              "name": "Bills D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
-              "pro": "WSH",
-              "proj": 4.7,
-              "actual": 0.0,
+              "pro": "BUF",
+              "proj": 7.4,
+              "actual": 5.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             }
           ]
         },
-        "played": false,
-        "margin": null,
-        "winner": null,
+        "played": true,
+        "margin": 26.7,
+        "winner": "Christian",
         "madness": {
-          "final": false,
-          "away_pending": [
-            {
-              "name": "CeeDee Lamb",
-              "pos": "WR",
-              "pro": "DAL",
-              "proj": 20.3,
-              "state": "pre"
-            },
-            {
-              "name": "Chase Brown",
-              "pos": "RB",
-              "pro": "CIN",
-              "proj": 13.4,
-              "state": "pre"
-            },
-            {
-              "name": "Travis Etienne Jr.",
-              "pos": "RB",
-              "pro": "NO",
-              "proj": 13.3,
-              "state": "pre"
-            },
-            {
-              "name": "DeVonta Smith",
-              "pos": "WR",
-              "pro": "PHI",
-              "proj": 16.7,
-              "state": "pre"
-            },
-            {
-              "name": "Jameson Williams",
-              "pos": "WR",
-              "pro": "DET",
-              "proj": 12.8,
-              "state": "pre"
-            },
-            {
-              "name": "Trevor Lawrence",
-              "pos": "QB",
-              "pro": "JAX",
-              "proj": 18.4,
-              "state": "pre"
-            },
-            {
-              "name": "George Kittle",
-              "pos": "TE",
-              "pro": "SF",
-              "proj": 13.7,
-              "state": "pre"
-            },
-            {
-              "name": "Brandon Aubrey",
-              "pos": "K",
-              "pro": "DAL",
-              "proj": 10.4,
-              "state": "pre"
-            },
-            {
-              "name": "Commanders D/ST",
-              "pos": "D/ST",
-              "pro": "WSH",
-              "proj": 4.7,
-              "state": "pre"
-            }
-          ],
-          "home_pending": [
-            {
-              "name": "Amon-Ra St. Brown",
-              "pos": "WR",
-              "pro": "DET",
-              "proj": 18.7,
-              "state": "pre"
-            },
-            {
-              "name": "Omarion Hampton",
-              "pos": "RB",
-              "pro": "LAC",
-              "proj": 11.6,
-              "state": "pre"
-            },
-            {
-              "name": "Christian Watson",
-              "pos": "WR",
-              "pro": "GB",
-              "proj": 14.1,
-              "state": "pre"
-            },
-            {
-              "name": "Tony Pollard",
-              "pos": "RB",
-              "pro": "TEN",
-              "proj": 17.2,
-              "state": "pre"
-            },
-            {
-              "name": "Quinshon Judkins",
-              "pos": "RB",
-              "pro": "CLE",
-              "proj": 11.4,
-              "state": "pre"
-            },
-            {
-              "name": "Patrick Mahomes",
-              "pos": "QB",
-              "pro": "KC",
-              "proj": 14.6,
-              "state": "pre"
-            },
-            {
-              "name": "Cam Little",
-              "pos": "K",
-              "pro": "JAX",
-              "proj": 11.9,
-              "state": "pre"
-            },
-            {
-              "name": "Chig Okonkwo",
-              "pos": "TE",
-              "pro": "WSH",
-              "proj": 9.6,
-              "state": "pre"
-            },
-            {
-              "name": "Buccaneers D/ST",
-              "pos": "D/ST",
-              "pro": "TB",
-              "proj": 8.1,
-              "state": "pre"
-            }
-          ],
-          "away_win": 53,
-          "home_win": 47,
+          "final": true,
+          "away_pending": [],
+          "home_pending": [],
+          "away_win": 100,
+          "home_win": 0,
           "source": "espn",
-          "away_expected": 123.7,
-          "home_expected": 117.2,
+          "away_expected": 111.5,
+          "home_expected": 84.8,
           "leader": "Christian",
           "trailer": "Grant",
-          "deficit": 0.0
+          "deficit": 26.7
         }
       },
       {
@@ -2257,10 +1894,10 @@
           "owner": "CJ",
           "owner_full": "Cj Woda",
           "record": "7-5",
-          "actual": 0.0,
-          "projected": 100.7,
-          "optimal_proj": 100.8,
-          "win_prob": 0.56,
+          "actual": 91.76,
+          "projected": 91.8,
+          "optimal_proj": 105.0,
+          "win_prob": 1.0,
           "starters": [
             {
               "name": "Rashee Rice",
@@ -2268,98 +1905,98 @@
               "pos": "WR",
               "pro": "KC",
               "proj": 10.3,
-              "actual": 0.0,
+              "actual": 9.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Emeka Egbuka",
               "slot": "WR",
               "pos": "WR",
               "pro": "TB",
-              "proj": 10.8,
-              "actual": 0.0,
+              "proj": 11.7,
+              "actual": 10.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Chuba Hubbard",
               "slot": "RB",
               "pos": "RB",
               "pro": "CAR",
-              "proj": 18.1,
-              "actual": 0.0,
+              "proj": 19.2,
+              "actual": 13.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Ka'imi Fairbairn",
               "slot": "K",
               "pos": "K",
               "pro": "HOU",
-              "proj": 10.2,
-              "actual": 0.0,
+              "proj": 8.4,
+              "actual": 3.7,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Tyler Shough",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "NO",
-              "proj": 14.2,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
-              "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Steelers D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PIT",
-              "proj": 5.8,
-              "actual": 0.0,
+              "proj": 5.9,
+              "actual": 8.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Ollie Gordon II",
               "slot": "RB",
               "pos": "RB",
               "pro": "MIA",
-              "proj": 13.6,
-              "actual": 0.0,
-              "injury": "",
+              "proj": 13.5,
+              "actual": 5.6,
+              "injury": "QUESTIONABLE",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "DK Metcalf",
               "slot": "FLEX",
               "pos": "WR",
               "pro": "PIT",
-              "proj": 10.4,
-              "actual": 0.0,
+              "proj": 9.8,
+              "actual": 9.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Darren Waller",
               "slot": "TE",
               "pos": "TE",
               "pro": "CAR",
-              "proj": 7.4,
-              "actual": 0.0,
+              "proj": 6.7,
+              "actual": 12.1,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Baker Mayfield",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "TB",
+              "proj": 16.5,
+              "actual": 19.36,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ],
           "players": [
@@ -2379,21 +2016,21 @@
               "pos": "WR",
               "pro": "KC",
               "proj": 10.3,
-              "actual": 0.0,
+              "actual": 9.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Emeka Egbuka",
               "slot": "WR",
               "pos": "WR",
               "pro": "TB",
-              "proj": 10.8,
-              "actual": 0.0,
+              "proj": 11.7,
+              "actual": 10.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "TreVeyon Henderson",
@@ -2420,52 +2057,41 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "CAR",
-              "proj": 18.1,
-              "actual": 0.0,
+              "proj": 19.2,
+              "actual": 13.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Ka'imi Fairbairn",
               "slot": "K",
               "pos": "K",
               "pro": "HOU",
-              "proj": 10.2,
-              "actual": 0.0,
+              "proj": 8.4,
+              "actual": 3.7,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Tyler Shough",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "NO",
-              "proj": 14.2,
-              "actual": 0.0,
-              "injury": "QUESTIONABLE",
-              "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Steelers D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PIT",
-              "proj": 5.8,
-              "actual": 0.0,
+              "proj": 5.9,
+              "actual": 8.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Devaughn Vele",
               "slot": "BE",
               "pos": "WR",
               "pro": "NO",
-              "proj": 8.6,
-              "actual": 0.0,
+              "proj": 8.2,
+              "actual": 12.0,
               "injury": "",
               "started": false
             },
@@ -2474,20 +2100,20 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "MIA",
-              "proj": 13.6,
-              "actual": 0.0,
-              "injury": "",
+              "proj": 13.5,
+              "actual": 5.6,
+              "injury": "QUESTIONABLE",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Juwan Johnson",
               "slot": "BE",
               "pos": "TE",
               "pro": "NO",
-              "proj": 4.9,
-              "actual": 0.0,
-              "injury": "OUT",
+              "proj": 4.8,
+              "actual": 1.3,
+              "injury": "",
               "started": false
             },
             {
@@ -2495,50 +2121,61 @@
               "slot": "FLEX",
               "pos": "WR",
               "pro": "PIT",
-              "proj": 10.4,
-              "actual": 0.0,
+              "proj": 9.8,
+              "actual": 9.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Darren Waller",
               "slot": "TE",
               "pos": "TE",
               "pro": "CAR",
-              "proj": 7.4,
-              "actual": 0.0,
+              "proj": 6.7,
+              "actual": 12.1,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Deshaun Watson",
-              "slot": "BE",
-              "pos": "QB",
-              "pro": "CLE",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT",
-              "started": false
-            },
-            {
-              "name": "Browns D/ST",
-              "slot": "BE",
-              "pos": "D/ST",
-              "pro": "CLE",
-              "proj": 4.2,
-              "actual": 0.0,
-              "injury": "",
-              "started": false
+              "done": true
             },
             {
               "name": "Tank Dell",
               "slot": "BE",
               "pos": "WR",
               "pro": "HOU",
-              "proj": 7.5,
-              "actual": 0.0,
+              "proj": 7.7,
+              "actual": 6.5,
+              "injury": "",
+              "started": false
+            },
+            {
+              "name": "Bryce Young",
+              "slot": "BE",
+              "pos": "QB",
+              "pro": "CAR",
+              "proj": 14.6,
+              "actual": 20.2,
+              "injury": "",
+              "started": false
+            },
+            {
+              "name": "Baker Mayfield",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "TB",
+              "proj": 16.5,
+              "actual": 19.36,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Devin Singletary",
+              "slot": "BE",
+              "pos": "RB",
+              "pro": "NYG",
+              "proj": 12.8,
+              "actual": 11.2,
               "injury": "",
               "started": false
             }
@@ -2550,65 +2187,65 @@
           "owner": "Leif",
           "owner_full": "Leif Engen",
           "record": "8-4",
-          "actual": 0.0,
-          "projected": 91.0,
-          "optimal_proj": 98.7,
-          "win_prob": 0.44,
+          "actual": 91.48,
+          "projected": 91.5,
+          "optimal_proj": 114.1,
+          "win_prob": 0.0,
           "starters": [
             {
               "name": "Christian McCaffrey",
               "slot": "RB",
               "pos": "RB",
               "pro": "SF",
-              "proj": 19.4,
-              "actual": 0.0,
+              "proj": 20.0,
+              "actual": 24.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Josh Allen",
               "slot": "QB",
               "pos": "QB",
               "pro": "BUF",
-              "proj": 20.4,
-              "actual": 0.0,
+              "proj": 20.3,
+              "actual": 21.68,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "David Montgomery",
               "slot": "RB",
               "pos": "RB",
               "pro": "HOU",
-              "proj": 8.9,
-              "actual": 0.0,
+              "proj": 9.0,
+              "actual": 7.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Kyle Pitts Sr.",
               "slot": "TE",
               "pos": "TE",
               "pro": "ATL",
-              "proj": 8.3,
-              "actual": 0.0,
+              "proj": 8.5,
+              "actual": 7.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Stefon Diggs",
               "slot": "WR",
               "pos": "WR",
               "pro": "WSH",
-              "proj": 13.7,
-              "actual": 0.0,
+              "proj": 12.8,
+              "actual": 6.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Texans D/ST",
@@ -2616,40 +2253,40 @@
               "pos": "D/ST",
               "pro": "HOU",
               "proj": 5.7,
-              "actual": 0.0,
+              "actual": 4.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Mike Evans",
               "slot": "WR",
               "pos": "WR",
               "pro": "SF",
-              "proj": 14.5,
-              "actual": 0.0,
+              "proj": 14.8,
+              "actual": 9.4,
               "injury": "",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Omar Cooper Jr.",
-              "slot": "FLEX",
-              "pos": "WR",
-              "pro": "NYJ",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT",
               "started": true,
               "done": true
             },
             {
-              "name": "Jason Sanders",
+              "name": "Chris Rodriguez Jr.",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "JAX",
+              "proj": 12.6,
+              "actual": 3.2,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Jake Bates",
               "slot": "K",
               "pos": "K",
-              "pro": "NYJ",
-              "proj": 0.0,
-              "actual": 0.0,
+              "pro": "DET",
+              "proj": 10.4,
+              "actual": 7.1,
               "injury": "",
               "started": true,
               "done": true
@@ -2661,11 +2298,11 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "SF",
-              "proj": 19.4,
-              "actual": 0.0,
+              "proj": 20.0,
+              "actual": 24.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Derrick Henry",
@@ -2682,11 +2319,11 @@
               "slot": "QB",
               "pos": "QB",
               "pro": "BUF",
-              "proj": 20.4,
-              "actual": 0.0,
+              "proj": 20.3,
+              "actual": 21.68,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Davante Adams",
@@ -2703,41 +2340,41 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "HOU",
-              "proj": 8.9,
-              "actual": 0.0,
+              "proj": 9.0,
+              "actual": 7.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Kyle Pitts Sr.",
               "slot": "TE",
               "pos": "TE",
               "pro": "ATL",
-              "proj": 8.3,
-              "actual": 0.0,
+              "proj": 8.5,
+              "actual": 7.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Stefon Diggs",
               "slot": "WR",
               "pos": "WR",
               "pro": "WSH",
-              "proj": 13.7,
-              "actual": 0.0,
+              "proj": 12.8,
+              "actual": 6.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Woody Marks",
               "slot": "BE",
               "pos": "RB",
               "pro": "HOU",
-              "proj": 7.1,
-              "actual": 0.0,
+              "proj": 7.0,
+              "actual": 7.9,
               "injury": "",
               "started": false
             },
@@ -2746,8 +2383,8 @@
               "slot": "BE",
               "pos": "RB",
               "pro": "SF",
-              "proj": 6.8,
-              "actual": 0.0,
+              "proj": 7.5,
+              "actual": 4.1,
               "injury": "",
               "started": false
             },
@@ -2757,42 +2394,42 @@
               "pos": "D/ST",
               "pro": "HOU",
               "proj": 5.7,
-              "actual": 0.0,
+              "actual": 4.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Mike Evans",
               "slot": "WR",
               "pos": "WR",
               "pro": "SF",
-              "proj": 14.5,
-              "actual": 0.0,
+              "proj": 14.8,
+              "actual": 9.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Omar Cooper Jr.",
-              "slot": "FLEX",
+              "slot": "BE",
               "pos": "WR",
               "pro": "NYJ",
               "proj": 0.0,
               "actual": 0.0,
               "injury": "OUT",
-              "started": true,
-              "done": true
+              "started": false
             },
             {
               "name": "Chris Rodriguez Jr.",
-              "slot": "BE",
+              "slot": "FLEX",
               "pos": "RB",
               "pro": "JAX",
-              "proj": 6.1,
-              "actual": 0.0,
+              "proj": 12.6,
+              "actual": 3.2,
               "injury": "",
-              "started": false
+              "started": true,
+              "done": true
             },
             {
               "name": "Courtland Sutton",
@@ -2805,25 +2442,14 @@
               "started": false
             },
             {
-              "name": "Kaleb Johnson",
-              "slot": "BE",
-              "pos": "RB",
-              "pro": "GB",
-              "proj": 3.2,
-              "actual": 0.0,
-              "injury": "",
-              "started": false
-            },
-            {
               "name": "Jason Sanders",
-              "slot": "K",
+              "slot": "BE",
               "pos": "K",
               "pro": "NYJ",
               "proj": 0.0,
               "actual": 0.0,
               "injury": "",
-              "started": true,
-              "done": true
+              "started": false
             },
             {
               "name": "Brandon Aiyuk",
@@ -2834,138 +2460,35 @@
               "actual": 0.0,
               "injury": "",
               "started": false
+            },
+            {
+              "name": "Jake Bates",
+              "slot": "K",
+              "pos": "K",
+              "pro": "DET",
+              "proj": 10.4,
+              "actual": 7.1,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ]
         },
-        "played": false,
-        "margin": null,
-        "winner": null,
+        "played": true,
+        "margin": 0.3,
+        "winner": "CJ",
         "madness": {
-          "final": false,
-          "away_pending": [
-            {
-              "name": "Christian McCaffrey",
-              "pos": "RB",
-              "pro": "SF",
-              "proj": 19.4,
-              "state": "pre"
-            },
-            {
-              "name": "Josh Allen",
-              "pos": "QB",
-              "pro": "BUF",
-              "proj": 20.4,
-              "state": "pre"
-            },
-            {
-              "name": "David Montgomery",
-              "pos": "RB",
-              "pro": "HOU",
-              "proj": 8.9,
-              "state": "pre"
-            },
-            {
-              "name": "Kyle Pitts Sr.",
-              "pos": "TE",
-              "pro": "ATL",
-              "proj": 8.3,
-              "state": "pre"
-            },
-            {
-              "name": "Stefon Diggs",
-              "pos": "WR",
-              "pro": "WSH",
-              "proj": 13.7,
-              "state": "pre"
-            },
-            {
-              "name": "Texans D/ST",
-              "pos": "D/ST",
-              "pro": "HOU",
-              "proj": 5.7,
-              "state": "pre"
-            },
-            {
-              "name": "Mike Evans",
-              "pos": "WR",
-              "pro": "SF",
-              "proj": 14.5,
-              "state": "pre"
-            }
-          ],
-          "home_pending": [
-            {
-              "name": "Rashee Rice",
-              "pos": "WR",
-              "pro": "KC",
-              "proj": 10.3,
-              "state": "pre"
-            },
-            {
-              "name": "Emeka Egbuka",
-              "pos": "WR",
-              "pro": "TB",
-              "proj": 10.8,
-              "state": "pre"
-            },
-            {
-              "name": "Chuba Hubbard",
-              "pos": "RB",
-              "pro": "CAR",
-              "proj": 18.1,
-              "state": "pre"
-            },
-            {
-              "name": "Ka'imi Fairbairn",
-              "pos": "K",
-              "pro": "HOU",
-              "proj": 10.2,
-              "state": "pre"
-            },
-            {
-              "name": "Tyler Shough",
-              "pos": "QB",
-              "pro": "NO",
-              "proj": 14.2,
-              "state": "pre"
-            },
-            {
-              "name": "Steelers D/ST",
-              "pos": "D/ST",
-              "pro": "PIT",
-              "proj": 5.8,
-              "state": "pre"
-            },
-            {
-              "name": "Ollie Gordon II",
-              "pos": "RB",
-              "pro": "MIA",
-              "proj": 13.6,
-              "state": "pre"
-            },
-            {
-              "name": "DK Metcalf",
-              "pos": "WR",
-              "pro": "PIT",
-              "proj": 10.4,
-              "state": "pre"
-            },
-            {
-              "name": "Darren Waller",
-              "pos": "TE",
-              "pro": "CAR",
-              "proj": 7.4,
-              "state": "pre"
-            }
-          ],
-          "away_win": 44,
-          "home_win": 56,
+          "final": true,
+          "away_pending": [],
+          "home_pending": [],
+          "away_win": 0,
+          "home_win": 100,
           "source": "espn",
-          "away_expected": 90.9,
-          "home_expected": 100.8,
-          "leader": "Leif",
-          "trailer": "CJ",
-          "deficit": 0.0
+          "away_expected": 91.5,
+          "home_expected": 91.8,
+          "leader": "CJ",
+          "trailer": "Leif",
+          "deficit": 0.3
         }
       },
       {
@@ -2975,40 +2498,18 @@
           "owner": "Kaleb",
           "owner_full": "Kaleb Nelson",
           "record": "8-4",
-          "actual": 0.0,
-          "projected": 73.6,
-          "optimal_proj": 90.1,
-          "win_prob": 0.19,
+          "actual": 120.92,
+          "projected": 120.9,
+          "optimal_proj": 81.9,
+          "win_prob": 1.0,
           "starters": [
-            {
-              "name": "Ashton Jeanty",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "LV",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": true
-            },
             {
               "name": "Drake London",
               "slot": "WR",
               "pos": "WR",
               "pro": "ATL",
-              "proj": 15.1,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Breece Hall",
-              "slot": "RB",
-              "pos": "RB",
-              "pro": "NYJ",
-              "proj": 0.0,
-              "actual": 0.0,
+              "proj": 15.5,
+              "actual": 22.8,
               "injury": "",
               "started": true,
               "done": true
@@ -3018,44 +2519,55 @@
               "slot": "WR",
               "pos": "WR",
               "pro": "TEN",
-              "proj": 13.3,
-              "actual": 0.0,
+              "proj": 12.8,
+              "actual": 30.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Harold Fannin Jr.",
               "slot": "TE",
               "pos": "TE",
               "pro": "CLE",
-              "proj": 10.2,
-              "actual": 0.0,
+              "proj": 9.7,
+              "actual": 11.1,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "RJ Harvey",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "DEN",
+              "proj": 8.7,
+              "actual": 17.6,
+              "injury": "",
+              "started": true,
+              "done": true
             },
             {
               "name": "KC Concepcion",
               "slot": "FLEX",
               "pos": "WR",
               "pro": "CLE",
-              "proj": 10.2,
-              "actual": 0.0,
+              "proj": 9.2,
+              "actual": 17.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Vikings D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "MIN",
-              "proj": 6.1,
-              "actual": 0.0,
+              "proj": 5.8,
+              "actual": 6.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Jared Goff",
@@ -3063,10 +2575,10 @@
               "pos": "QB",
               "pro": "DET",
               "proj": 18.7,
-              "actual": 0.0,
+              "actual": 15.32,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Harrison Butker",
@@ -3077,50 +2589,59 @@
               "actual": 0.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Tyrone Tracy Jr.",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "NYG",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "INJURY_RESERVE",
+              "started": true,
+              "done": true
             }
           ],
           "players": [
             {
               "name": "Ashton Jeanty",
-              "slot": "RB",
+              "slot": "BE",
               "pos": "RB",
               "pro": "LV",
               "proj": 0.0,
               "actual": 0.0,
               "injury": "",
-              "started": true,
-              "done": true
+              "started": false
             },
             {
               "name": "Drake London",
               "slot": "WR",
               "pos": "WR",
               "pro": "ATL",
-              "proj": 15.1,
-              "actual": 0.0,
+              "proj": 15.5,
+              "actual": 22.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Breece Hall",
-              "slot": "RB",
+              "slot": "BE",
               "pos": "RB",
               "pro": "NYJ",
               "proj": 0.0,
               "actual": 0.0,
               "injury": "",
-              "started": true,
-              "done": true
+              "started": false
             },
             {
               "name": "Ladd McConkey",
               "slot": "BE",
               "pos": "WR",
               "pro": "LAC",
-              "proj": 10.2,
-              "actual": 0.0,
+              "proj": 10.7,
+              "actual": 17.2,
               "injury": "",
               "started": false
             },
@@ -3129,22 +2650,22 @@
               "slot": "WR",
               "pos": "WR",
               "pro": "TEN",
-              "proj": 13.3,
-              "actual": 0.0,
+              "proj": 12.8,
+              "actual": 30.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Harold Fannin Jr.",
               "slot": "TE",
               "pos": "TE",
               "pro": "CLE",
-              "proj": 10.2,
-              "actual": 0.0,
+              "proj": 9.7,
+              "actual": 11.1,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Jordan Addison",
@@ -3152,38 +2673,39 @@
               "pos": "WR",
               "pro": "MIN",
               "proj": 10.5,
-              "actual": 0.0,
-              "injury": "OUT",
+              "actual": 6.1,
+              "injury": "QUESTIONABLE",
               "started": false
             },
             {
               "name": "RJ Harvey",
-              "slot": "IR",
+              "slot": "RB",
               "pos": "RB",
               "pro": "DEN",
-              "proj": 7.8,
-              "actual": 0.0,
-              "injury": "INJURY_RESERVE",
-              "started": false
+              "proj": 8.7,
+              "actual": 17.6,
+              "injury": "",
+              "started": true,
+              "done": true
             },
             {
               "name": "KC Concepcion",
               "slot": "FLEX",
               "pos": "WR",
               "pro": "CLE",
-              "proj": 10.2,
-              "actual": 0.0,
+              "proj": 9.2,
+              "actual": 17.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Keenan Allen",
               "slot": "BE",
               "pos": "WR",
               "pro": "SF",
-              "proj": 6.7,
-              "actual": 0.0,
+              "proj": 9.8,
+              "actual": 22.9,
               "injury": "",
               "started": false
             },
@@ -3192,11 +2714,11 @@
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "MIN",
-              "proj": 6.1,
-              "actual": 0.0,
+              "proj": 5.8,
+              "actual": 6.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Jared Goff",
@@ -3204,10 +2726,10 @@
               "pos": "QB",
               "pro": "DET",
               "proj": 18.7,
-              "actual": 0.0,
+              "actual": 15.32,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tre Tucker",
@@ -3228,17 +2750,7 @@
               "actual": 0.0,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Dontayvion Wicks",
-              "slot": "BE",
-              "pos": "WR",
-              "pro": "PHI",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "INJURY_RESERVE",
-              "started": false
+              "done": true
             },
             {
               "name": "Michael Mayer",
@@ -3252,13 +2764,24 @@
             },
             {
               "name": "Bam Knight",
-              "slot": "BE",
+              "slot": "IR",
               "pos": "RB",
               "pro": "ARI",
-              "proj": 8.4,
+              "proj": 0.0,
               "actual": 0.0,
-              "injury": "DOUBTFUL",
+              "injury": "OUT",
               "started": false
+            },
+            {
+              "name": "Tyrone Tracy Jr.",
+              "slot": "RB",
+              "pos": "RB",
+              "pro": "NYG",
+              "proj": 0.0,
+              "actual": 0.0,
+              "injury": "INJURY_RESERVE",
+              "started": true,
+              "done": true
             }
           ]
         },
@@ -3268,65 +2791,65 @@
           "owner": "Mitchell",
           "owner_full": "Mitchell Max",
           "record": "4-8",
-          "actual": 0.0,
-          "projected": 129.1,
-          "optimal_proj": 129.7,
-          "win_prob": 0.81,
+          "actual": 101.92,
+          "projected": 101.9,
+          "optimal_proj": 128.6,
+          "win_prob": 0.0,
           "starters": [
             {
               "name": "Jahmyr Gibbs",
               "slot": "RB",
               "pos": "RB",
               "pro": "DET",
-              "proj": 28.5,
-              "actual": 0.0,
-              "injury": "",
+              "proj": 28.4,
+              "actual": 23.5,
+              "injury": "QUESTIONABLE",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Nico Collins",
               "slot": "WR",
               "pos": "WR",
               "pro": "HOU",
-              "proj": 13.4,
-              "actual": 0.0,
+              "proj": 12.6,
+              "actual": 4.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "DJ Moore",
               "slot": "FLEX",
               "pos": "WR",
               "pro": "BUF",
-              "proj": 13.3,
-              "actual": 0.0,
+              "proj": 13.5,
+              "actual": 7.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Matthew Golden",
               "slot": "WR",
               "pos": "WR",
               "pro": "GB",
-              "proj": 16.8,
-              "actual": 0.0,
+              "proj": 16.0,
+              "actual": 25.6,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Travis Kelce",
               "slot": "TE",
               "pos": "TE",
               "pro": "KC",
-              "proj": 11.2,
-              "actual": 0.0,
+              "proj": 11.1,
+              "actual": 6.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Broncos D/ST",
@@ -3334,21 +2857,21 @@
               "pos": "D/ST",
               "pro": "DEN",
               "proj": 7.6,
-              "actual": 0.0,
+              "actual": 10.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Jordan Mason",
               "slot": "RB",
               "pos": "RB",
               "pro": "MIN",
-              "proj": 10.4,
-              "actual": 0.0,
+              "proj": 10.9,
+              "actual": 11.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Dak Prescott",
@@ -3356,10 +2879,10 @@
               "pos": "QB",
               "pro": "DAL",
               "proj": 17.3,
-              "actual": 0.0,
+              "actual": 7.82,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Dominic Zvada",
@@ -3367,10 +2890,10 @@
               "pos": "K",
               "pro": "NYG",
               "proj": 10.6,
-              "actual": 0.0,
+              "actual": 5.1,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             }
           ],
           "players": [
@@ -3379,22 +2902,22 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "DET",
-              "proj": 28.5,
-              "actual": 0.0,
-              "injury": "",
+              "proj": 28.4,
+              "actual": 23.5,
+              "injury": "QUESTIONABLE",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Nico Collins",
               "slot": "WR",
               "pos": "WR",
               "pro": "HOU",
-              "proj": 13.4,
-              "actual": 0.0,
+              "proj": 12.6,
+              "actual": 4.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tyler Warren",
@@ -3411,43 +2934,33 @@
               "slot": "FLEX",
               "pos": "WR",
               "pro": "BUF",
-              "proj": 13.3,
-              "actual": 0.0,
+              "proj": 13.5,
+              "actual": 7.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Matthew Golden",
               "slot": "WR",
               "pos": "WR",
               "pro": "GB",
-              "proj": 16.8,
-              "actual": 0.0,
+              "proj": 16.0,
+              "actual": 25.6,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Rachaad White",
-              "slot": "BE",
-              "pos": "RB",
-              "pro": "WSH",
-              "proj": 4.8,
-              "actual": 0.0,
-              "injury": "",
-              "started": false
+              "done": true
             },
             {
               "name": "Travis Kelce",
               "slot": "TE",
               "pos": "TE",
               "pro": "KC",
-              "proj": 11.2,
-              "actual": 0.0,
+              "proj": 11.1,
+              "actual": 6.4,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Broncos D/ST",
@@ -3455,10 +2968,10 @@
               "pos": "D/ST",
               "pro": "DEN",
               "proj": 7.6,
-              "actual": 0.0,
+              "actual": 10.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Sam Darnold",
@@ -3466,7 +2979,7 @@
               "pos": "QB",
               "pro": "SEA",
               "proj": 17.9,
-              "actual": 0.0,
+              "actual": 6.28,
               "injury": "",
               "started": false
             },
@@ -3475,11 +2988,11 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "MIN",
-              "proj": 10.4,
-              "actual": 0.0,
+              "proj": 10.9,
+              "actual": 11.5,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Dak Prescott",
@@ -3487,10 +3000,10 @@
               "pos": "QB",
               "pro": "DAL",
               "proj": 17.3,
-              "actual": 0.0,
+              "actual": 7.82,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tyjae Spears",
@@ -3517,8 +3030,8 @@
               "slot": "BE",
               "pos": "WR",
               "pro": "WSH",
-              "proj": 8.7,
-              "actual": 0.0,
+              "proj": 8.2,
+              "actual": 9.6,
               "injury": "",
               "started": false
             },
@@ -3528,152 +3041,48 @@
               "pos": "K",
               "pro": "NYG",
               "proj": 10.6,
-              "actual": 0.0,
+              "actual": 5.1,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Packers D/ST",
               "slot": "BE",
               "pos": "D/ST",
               "pro": "GB",
-              "proj": 6.1,
-              "actual": 0.0,
+              "proj": 7.1,
+              "actual": 10.0,
+              "injury": "",
+              "started": false
+            },
+            {
+              "name": "Austin Ekeler",
+              "slot": "BE",
+              "pos": "RB",
+              "pro": "WSH",
+              "proj": 9.2,
+              "actual": 5.2,
               "injury": "",
               "started": false
             }
           ]
         },
-        "played": false,
-        "margin": null,
-        "winner": null,
+        "played": true,
+        "margin": 19.0,
+        "winner": "Kaleb",
         "madness": {
-          "final": false,
-          "away_pending": [
-            {
-              "name": "Jahmyr Gibbs",
-              "pos": "RB",
-              "pro": "DET",
-              "proj": 28.5,
-              "state": "pre"
-            },
-            {
-              "name": "Nico Collins",
-              "pos": "WR",
-              "pro": "HOU",
-              "proj": 13.4,
-              "state": "pre"
-            },
-            {
-              "name": "DJ Moore",
-              "pos": "WR",
-              "pro": "BUF",
-              "proj": 13.3,
-              "state": "pre"
-            },
-            {
-              "name": "Matthew Golden",
-              "pos": "WR",
-              "pro": "GB",
-              "proj": 16.8,
-              "state": "pre"
-            },
-            {
-              "name": "Travis Kelce",
-              "pos": "TE",
-              "pro": "KC",
-              "proj": 11.2,
-              "state": "pre"
-            },
-            {
-              "name": "Broncos D/ST",
-              "pos": "D/ST",
-              "pro": "DEN",
-              "proj": 7.6,
-              "state": "pre"
-            },
-            {
-              "name": "Jordan Mason",
-              "pos": "RB",
-              "pro": "MIN",
-              "proj": 10.4,
-              "state": "pre"
-            },
-            {
-              "name": "Dak Prescott",
-              "pos": "QB",
-              "pro": "DAL",
-              "proj": 17.3,
-              "state": "pre"
-            },
-            {
-              "name": "Dominic Zvada",
-              "pos": "K",
-              "pro": "NYG",
-              "proj": 10.6,
-              "state": "pre"
-            }
-          ],
-          "home_pending": [
-            {
-              "name": "Drake London",
-              "pos": "WR",
-              "pro": "ATL",
-              "proj": 15.1,
-              "state": "pre"
-            },
-            {
-              "name": "Carnell Tate",
-              "pos": "WR",
-              "pro": "TEN",
-              "proj": 13.3,
-              "state": "pre"
-            },
-            {
-              "name": "Harold Fannin Jr.",
-              "pos": "TE",
-              "pro": "CLE",
-              "proj": 10.2,
-              "state": "pre"
-            },
-            {
-              "name": "KC Concepcion",
-              "pos": "WR",
-              "pro": "CLE",
-              "proj": 10.2,
-              "state": "pre"
-            },
-            {
-              "name": "Vikings D/ST",
-              "pos": "D/ST",
-              "pro": "MIN",
-              "proj": 6.1,
-              "state": "pre"
-            },
-            {
-              "name": "Jared Goff",
-              "pos": "QB",
-              "pro": "DET",
-              "proj": 18.7,
-              "state": "pre"
-            },
-            {
-              "name": "Harrison Butker",
-              "pos": "K",
-              "pro": "KC",
-              "proj": 0.0,
-              "state": "pre"
-            }
-          ],
-          "away_win": 81,
-          "home_win": 19,
+          "final": true,
+          "away_pending": [],
+          "home_pending": [],
+          "away_win": 0,
+          "home_win": 100,
           "source": "espn",
-          "away_expected": 129.1,
-          "home_expected": 73.6,
-          "leader": "Mitchell",
-          "trailer": "Kaleb",
-          "deficit": 0.0
+          "away_expected": 101.9,
+          "home_expected": 120.9,
+          "leader": "Kaleb",
+          "trailer": "Mitchell",
+          "deficit": 19.0
         }
       },
       {
@@ -3683,10 +3092,10 @@
           "owner": "Noah",
           "owner_full": "Noah Thesing",
           "record": "3-9",
-          "actual": 0.0,
-          "projected": 88.2,
-          "optimal_proj": 109.9,
-          "win_prob": 0.43,
+          "actual": 71.6,
+          "projected": 71.6,
+          "optimal_proj": 114.7,
+          "win_prob": 0.0,
           "starters": [
             {
               "name": "James Cook III",
@@ -3694,18 +3103,7 @@
               "pos": "RB",
               "pro": "BUF",
               "proj": 18.2,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Garrett Wilson",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "NYJ",
-              "proj": 0.0,
-              "actual": 0.0,
+              "actual": 14.3,
               "injury": "",
               "started": true,
               "done": true
@@ -3715,22 +3113,33 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "NE",
-              "proj": 14.5,
-              "actual": 0.0,
+              "proj": 14.4,
+              "actual": 15.6,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
-              "name": "Josh Downs",
-              "slot": "FLEX",
+              "name": "Jordyn Tyson",
+              "slot": "WR",
               "pos": "WR",
-              "pro": "KC",
-              "proj": 7.3,
-              "actual": 0.0,
+              "pro": "NO",
+              "proj": 8.5,
+              "actual": 5.8,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Jaylen Waddle",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "DEN",
+              "proj": 9.4,
+              "actual": 10.6,
+              "injury": "",
+              "started": true,
+              "done": true
             },
             {
               "name": "Sam LaPorta",
@@ -3738,54 +3147,54 @@
               "pos": "TE",
               "pro": "DET",
               "proj": 10.8,
-              "actual": 0.0,
+              "actual": 5.3,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Jayden Daniels",
               "slot": "QB",
               "pos": "QB",
               "pro": "WSH",
-              "proj": 22.8,
-              "actual": 0.0,
-              "injury": "",
+              "proj": 21.6,
+              "actual": 0.4,
+              "injury": "QUESTIONABLE",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Antonio Williams",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "WSH",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "DOUBTFUL",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Patriots D/ST",
-              "slot": "D/ST",
-              "pos": "D/ST",
-              "pro": "NE",
-              "proj": 3.6,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Drew Stevens",
               "slot": "K",
               "pos": "K",
               "pro": "WSH",
-              "proj": 11.0,
-              "actual": 0.0,
+              "proj": 9.4,
+              "actual": 11.1,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "Cardinals D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "ARI",
+              "proj": 6.4,
+              "actual": 6.0,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Kyren Williams",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "LAR",
+              "proj": 16.0,
+              "actual": 2.5,
+              "injury": "QUESTIONABLE",
+              "started": true,
+              "done": true
             }
           ],
           "players": [
@@ -3795,18 +3204,7 @@
               "pos": "RB",
               "pro": "BUF",
               "proj": 18.2,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Garrett Wilson",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "NYJ",
-              "proj": 0.0,
-              "actual": 0.0,
+              "actual": 14.3,
               "injury": "",
               "started": true,
               "done": true
@@ -3816,32 +3214,32 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "NE",
-              "proj": 14.5,
-              "actual": 0.0,
+              "proj": 14.4,
+              "actual": 15.6,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Josh Downs",
-              "slot": "FLEX",
+              "slot": "BE",
               "pos": "WR",
               "pro": "KC",
-              "proj": 7.3,
-              "actual": 0.0,
+              "proj": 7.2,
+              "actual": 16.6,
               "injury": "",
-              "started": true,
-              "done": false
+              "started": false
             },
             {
               "name": "Jordyn Tyson",
-              "slot": "BE",
+              "slot": "WR",
               "pos": "WR",
               "pro": "NO",
-              "proj": 9.0,
-              "actual": 0.0,
+              "proj": 8.5,
+              "actual": 5.8,
               "injury": "",
-              "started": false
+              "started": true,
+              "done": true
             },
             {
               "name": "Ja'Kobi Lane",
@@ -3855,31 +3253,22 @@
             },
             {
               "name": "Jaylen Waddle",
-              "slot": "BE",
+              "slot": "WR",
               "pos": "WR",
               "pro": "DEN",
               "proj": 9.4,
-              "actual": 0.0,
+              "actual": 10.6,
               "injury": "",
-              "started": false
-            },
-            {
-              "name": "Seth McGowan",
-              "slot": "IR",
-              "pos": "RB",
-              "pro": "IND",
-              "proj": 0.0,
-              "actual": 0.0,
-              "injury": "OUT",
-              "started": false
+              "started": true,
+              "done": true
             },
             {
               "name": "Jaguars D/ST",
               "slot": "BE",
               "pos": "D/ST",
               "pro": "JAX",
-              "proj": 5.2,
-              "actual": 0.0,
+              "proj": 5.6,
+              "actual": 1.0,
               "injury": "",
               "started": false
             },
@@ -3889,7 +3278,7 @@
               "pos": "RB",
               "pro": "CIN",
               "proj": 9.0,
-              "actual": 0.0,
+              "actual": 5.7,
               "injury": "",
               "started": false
             },
@@ -3898,8 +3287,8 @@
               "slot": "BE",
               "pos": "TE",
               "pro": "CIN",
-              "proj": 6.8,
-              "actual": 0.0,
+              "proj": 8.1,
+              "actual": 2.2,
               "injury": "",
               "started": false
             },
@@ -3909,62 +3298,82 @@
               "pos": "TE",
               "pro": "DET",
               "proj": 10.8,
-              "actual": 0.0,
+              "actual": 5.3,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Jayden Daniels",
               "slot": "QB",
               "pos": "QB",
               "pro": "WSH",
-              "proj": 22.8,
-              "actual": 0.0,
-              "injury": "",
+              "proj": 21.6,
+              "actual": 0.4,
+              "injury": "QUESTIONABLE",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Antonio Williams",
-              "slot": "WR",
+              "slot": "IR",
               "pos": "WR",
               "pro": "WSH",
               "proj": 0.0,
               "actual": 0.0,
-              "injury": "DOUBTFUL",
-              "started": true,
-              "done": false
+              "injury": "OUT",
+              "started": false
             },
             {
               "name": "Patriots D/ST",
-              "slot": "D/ST",
+              "slot": "BE",
               "pos": "D/ST",
               "pro": "NE",
-              "proj": 3.6,
-              "actual": 0.0,
+              "proj": 3.5,
+              "actual": 1.0,
               "injury": "",
-              "started": true,
-              "done": false
+              "started": false
             },
             {
               "name": "Drew Stevens",
               "slot": "K",
               "pos": "K",
               "pro": "WSH",
-              "proj": 11.0,
-              "actual": 0.0,
+              "proj": 9.4,
+              "actual": 11.1,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
-              "name": "Jack Bech",
+              "name": "Cardinals D/ST",
+              "slot": "D/ST",
+              "pos": "D/ST",
+              "pro": "ARI",
+              "proj": 6.4,
+              "actual": 6.0,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Kyren Williams",
+              "slot": "FLEX",
+              "pos": "RB",
+              "pro": "LAR",
+              "proj": 16.0,
+              "actual": 2.5,
+              "injury": "QUESTIONABLE",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Joey Slye",
               "slot": "BE",
-              "pos": "WR",
-              "pro": "LV",
-              "proj": 0.0,
-              "actual": 0.0,
+              "pos": "K",
+              "pro": "TEN",
+              "proj": 7.8,
+              "actual": 8.5,
               "injury": "",
               "started": false
             }
@@ -3976,10 +3385,10 @@
           "owner": "Peter",
           "owner_full": "Peter Lundquist",
           "record": "5-7",
-          "actual": 0.0,
-          "projected": 98.9,
-          "optimal_proj": 109.9,
-          "win_prob": 0.57,
+          "actual": 77.6,
+          "projected": 77.6,
+          "optimal_proj": 109.5,
+          "win_prob": 1.0,
           "starters": [
             {
               "name": "Bijan Robinson",
@@ -3987,98 +3396,98 @@
               "pos": "RB",
               "pro": "ATL",
               "proj": 21.0,
-              "actual": 0.0,
+              "actual": 15.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "George Pickens",
               "slot": "WR",
               "pos": "WR",
               "pro": "DAL",
-              "proj": 14.8,
-              "actual": 0.0,
+              "proj": 14.9,
+              "actual": 5.3,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tucker Kraft",
-              "slot": "TE",
+              "slot": "FLEX",
               "pos": "TE",
               "pro": "GB",
-              "proj": 9.5,
-              "actual": 0.0,
+              "proj": 9.4,
+              "actual": 3.7,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Kyle Monangai",
-              "slot": "FLEX",
-              "pos": "RB",
-              "pro": "CHI",
-              "proj": 8.7,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Evan McPherson",
               "slot": "K",
               "pos": "K",
               "pro": "CIN",
-              "proj": 8.3,
-              "actual": 0.0,
+              "proj": 7.7,
+              "actual": 2.9,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Denzel Boston",
-              "slot": "WR",
-              "pos": "WR",
-              "pro": "CLE",
-              "proj": 10.9,
-              "actual": 0.0,
-              "injury": "OUT",
-              "started": true,
-              "done": false
-            },
-            {
-              "name": "Kirk Cousins",
-              "slot": "QB",
-              "pos": "QB",
-              "pro": "MIN",
-              "proj": 15.2,
-              "actual": 0.0,
-              "injury": "",
-              "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Jaylen Warren",
               "slot": "RB",
               "pos": "RB",
               "pro": "PIT",
-              "proj": 14.0,
-              "actual": 0.0,
+              "proj": 13.9,
+              "actual": 11.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Eagles D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PHI",
-              "proj": 7.5,
-              "actual": 0.0,
+              "proj": 6.9,
+              "actual": 8.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
+            },
+            {
+              "name": "AJ Barner",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "SEA",
+              "proj": 9.5,
+              "actual": 16.6,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Malachi Fields",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "NYG",
+              "proj": 10.1,
+              "actual": 4.4,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Joe Milton III",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "PHI",
+              "proj": 16.1,
+              "actual": 9.8,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ],
           "players": [
@@ -4088,10 +3497,10 @@
               "pos": "RB",
               "pro": "ATL",
               "proj": 21.0,
-              "actual": 0.0,
+              "actual": 15.2,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "A.J. Brown",
@@ -4108,55 +3517,53 @@
               "slot": "WR",
               "pos": "WR",
               "pro": "DAL",
-              "proj": 14.8,
-              "actual": 0.0,
+              "proj": 14.9,
+              "actual": 5.3,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Tucker Kraft",
-              "slot": "TE",
+              "slot": "FLEX",
               "pos": "TE",
               "pro": "GB",
-              "proj": 9.5,
-              "actual": 0.0,
+              "proj": 9.4,
+              "actual": 3.7,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Kyle Monangai",
-              "slot": "FLEX",
+              "slot": "BE",
               "pos": "RB",
               "pro": "CHI",
-              "proj": 8.7,
-              "actual": 0.0,
+              "proj": 8.5,
+              "actual": 7.8,
               "injury": "",
-              "started": true,
-              "done": false
+              "started": false
             },
             {
               "name": "Evan McPherson",
               "slot": "K",
               "pos": "K",
               "pro": "CIN",
-              "proj": 8.3,
-              "actual": 0.0,
+              "proj": 7.7,
+              "actual": 2.9,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Denzel Boston",
-              "slot": "WR",
+              "slot": "BE",
               "pos": "WR",
               "pro": "CLE",
-              "proj": 10.9,
-              "actual": 0.0,
-              "injury": "OUT",
-              "started": true,
-              "done": false
+              "proj": 9.3,
+              "actual": 2.9,
+              "injury": "",
+              "started": false
             },
             {
               "name": "Adonai Mitchell",
@@ -4180,14 +3587,13 @@
             },
             {
               "name": "Kirk Cousins",
-              "slot": "QB",
+              "slot": "BE",
               "pos": "QB",
               "pro": "MIN",
-              "proj": 15.2,
-              "actual": 0.0,
+              "proj": 15.4,
+              "actual": 21.68,
               "injury": "",
-              "started": true,
-              "done": false
+              "started": false
             },
             {
               "name": "Brock Bowers",
@@ -4204,184 +3610,86 @@
               "slot": "RB",
               "pos": "RB",
               "pro": "PIT",
-              "proj": 14.0,
-              "actual": 0.0,
+              "proj": 13.9,
+              "actual": 11.7,
               "injury": "",
               "started": true,
-              "done": false
-            },
-            {
-              "name": "Cowboys D/ST",
-              "slot": "BE",
-              "pos": "D/ST",
-              "pro": "DAL",
-              "proj": 4.8,
-              "actual": 0.0,
-              "injury": "",
-              "started": false
+              "done": true
             },
             {
               "name": "Eagles D/ST",
               "slot": "D/ST",
               "pos": "D/ST",
               "pro": "PHI",
-              "proj": 7.5,
-              "actual": 0.0,
+              "proj": 6.9,
+              "actual": 8.0,
               "injury": "",
               "started": true,
-              "done": false
+              "done": true
             },
             {
               "name": "Brian Thomas Jr.",
               "slot": "BE",
               "pos": "WR",
               "pro": "JAX",
-              "proj": 7.8,
+              "proj": 7.4,
               "actual": 0.0,
               "injury": "",
               "started": false
+            },
+            {
+              "name": "AJ Barner",
+              "slot": "TE",
+              "pos": "TE",
+              "pro": "SEA",
+              "proj": 9.5,
+              "actual": 16.6,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Malachi Fields",
+              "slot": "WR",
+              "pos": "WR",
+              "pro": "NYG",
+              "proj": 10.1,
+              "actual": 4.4,
+              "injury": "",
+              "started": true,
+              "done": true
+            },
+            {
+              "name": "Joe Milton III",
+              "slot": "QB",
+              "pos": "QB",
+              "pro": "PHI",
+              "proj": 16.1,
+              "actual": 9.8,
+              "injury": "",
+              "started": true,
+              "done": true
             }
           ]
         },
-        "played": false,
-        "margin": null,
-        "winner": null,
+        "played": true,
+        "margin": 6.0,
+        "winner": "Peter",
         "madness": {
-          "final": false,
-          "away_pending": [
-            {
-              "name": "Bijan Robinson",
-              "pos": "RB",
-              "pro": "ATL",
-              "proj": 21.0,
-              "state": "pre"
-            },
-            {
-              "name": "George Pickens",
-              "pos": "WR",
-              "pro": "DAL",
-              "proj": 14.8,
-              "state": "pre"
-            },
-            {
-              "name": "Tucker Kraft",
-              "pos": "TE",
-              "pro": "GB",
-              "proj": 9.5,
-              "state": "pre"
-            },
-            {
-              "name": "Kyle Monangai",
-              "pos": "RB",
-              "pro": "CHI",
-              "proj": 8.7,
-              "state": "pre"
-            },
-            {
-              "name": "Evan McPherson",
-              "pos": "K",
-              "pro": "CIN",
-              "proj": 8.3,
-              "state": "pre"
-            },
-            {
-              "name": "Denzel Boston",
-              "pos": "WR",
-              "pro": "CLE",
-              "proj": 10.9,
-              "state": "pre"
-            },
-            {
-              "name": "Kirk Cousins",
-              "pos": "QB",
-              "pro": "MIN",
-              "proj": 15.2,
-              "state": "pre"
-            },
-            {
-              "name": "Jaylen Warren",
-              "pos": "RB",
-              "pro": "PIT",
-              "proj": 14.0,
-              "state": "pre"
-            },
-            {
-              "name": "Eagles D/ST",
-              "pos": "D/ST",
-              "pro": "PHI",
-              "proj": 7.5,
-              "state": "pre"
-            }
-          ],
-          "home_pending": [
-            {
-              "name": "James Cook III",
-              "pos": "RB",
-              "pro": "BUF",
-              "proj": 18.2,
-              "state": "pre"
-            },
-            {
-              "name": "Rhamondre Stevenson",
-              "pos": "RB",
-              "pro": "NE",
-              "proj": 14.5,
-              "state": "pre"
-            },
-            {
-              "name": "Josh Downs",
-              "pos": "WR",
-              "pro": "KC",
-              "proj": 7.3,
-              "state": "pre"
-            },
-            {
-              "name": "Sam LaPorta",
-              "pos": "TE",
-              "pro": "DET",
-              "proj": 10.8,
-              "state": "pre"
-            },
-            {
-              "name": "Jayden Daniels",
-              "pos": "QB",
-              "pro": "WSH",
-              "proj": 22.8,
-              "state": "pre"
-            },
-            {
-              "name": "Antonio Williams",
-              "pos": "WR",
-              "pro": "WSH",
-              "proj": 0.0,
-              "state": "pre"
-            },
-            {
-              "name": "Patriots D/ST",
-              "pos": "D/ST",
-              "pro": "NE",
-              "proj": 3.6,
-              "state": "pre"
-            },
-            {
-              "name": "Drew Stevens",
-              "pos": "K",
-              "pro": "WSH",
-              "proj": 11.0,
-              "state": "pre"
-            }
-          ],
-          "away_win": 57,
-          "home_win": 43,
+          "final": true,
+          "away_pending": [],
+          "home_pending": [],
+          "away_win": 100,
+          "home_win": 0,
           "source": "espn",
-          "away_expected": 109.9,
-          "home_expected": 88.2,
+          "away_expected": 77.6,
+          "home_expected": 71.6,
           "leader": "Peter",
           "trailer": "Noah",
-          "deficit": 0.0
+          "deficit": 6.0
         }
       }
     ]
   },
-  "post": "Week 13 Monday Night Madness\n\nZero games are final and all six matchups come down to Monday night.\n\nGGs\n\n19% Kaleb\nFinding Nico vs PA Dive Your Way\nKaleb is tied and still has Drake London at 15.1, Carnell Tate at 13.3, Harold Fannin Jr. at 10.2, KC Concepcion at 10.2, the Vikings D/ST at 6.1 and Jared Goff at 18.7. Mitchell still has Jahmyr Gibbs at 28.5, Dak Prescott at 17.3, Matthew Golden at 16.8, Nico Collins at 13.4, DJ Moore at 13.3, Travis Kelce at 11.2, Dominic Zvada at 10.6, Jordan Mason at 10.4 and the Broncos D/ST at 7.6.\n\n43% Noah\nThe Basement Of KK vs Think I Heard A Bell\nNoah is tied and still has Jayden Daniels at 22.8, James Cook III at 18.2, Rhamondre Stevenson at 14.5, Drew Stevens at 11.0, Sam LaPorta at 10.8 and Josh Downs at 7.3. Peter still has Bijan Robinson at 21.0, Kirk Cousins at 15.2, George Pickens at 14.8, Jaylen Warren at 14.0, Denzel Boston at 10.9, Tucker Kraft at 9.5, Kyle Monangai at 8.7, Evan McPherson at 8.3 and the Eagles D/ST at 7.5.\n\n44% Leif\nJoey Lunchbox vs Taylor Gang\nLeif is tied and still has Josh Allen at 20.4, Christian McCaffrey at 19.4, Mike Evans at 14.5, Stefon Diggs at 13.7, David Montgomery at 8.9, Kyle Pitts Sr. at 8.3 and the Texans D/ST at 5.7. CJ still has Chuba Hubbard at 18.1, Tyler Shough at 14.2, Ollie Gordon II at 13.6, DK Metcalf at 10.4, Emeka Egbuka at 10.8, Rashee Rice at 10.3, Ka'imi Fairbairn at 10.2, Darren Waller at 7.4 and the Steelers D/ST at 5.8.\n\n47% Adam\nUncut Cokerr vs RIPukachu\nAdam is tied and still has Jaxon Smith-Njigba at 24.8, Bucky Irving at 23.0, Chris Olave at 14.8, Rome Odunze at 11.9, Will Reichard at 10.2 and Dylan Sampson at 9.4. John still has Caleb Williams at 15.5, Blake Corum at 15.4, Jonah Coleman at 15.3, Trey McBride at 15.0, D'Andre Swift at 14.5, Tee Higgins at 13.9, Tyler Bass at 11.5, DeMario Douglas at 7.8 and the Chargers D/ST at 3.9.\n\n47% Logan\nRunnin' Rezac vs A Slap in the Face\nLogan is tied and still has Joe Burrow at 20.5, Justin Jefferson at 18.2, Zach Charbonnet at 15.9, Tetairoa McMillan at 13.7, Josh Jacobs at 13.5, Luther Burden III at 12.4, Isaiah Likely at 10.7, Chase McLaughlin at 10.1 and the Chiefs D/ST at 4.8. Isaac still has Ja'Marr Chase at 21.3, Malik Nabers at 16.1, C.J. Stroud at 16.1, Javonte Williams at 14.8, Saquon Barkley at 12.8, T.J. Hockenson at 12.0, Cam Skattebo at 11.3 and the Bengals D/ST at 7.0.\n\n47% Grant\nThe Aura Farm vs Amon that inhaler\nGrant is tied and still has Amon-Ra St. Brown at 18.7, Tony Pollard at 17.2, Patrick Mahomes at 14.6, Christian Watson at 14.1, Cam Little at 11.9, Omarion Hampton at 11.6, Quinshon Judkins at 11.4, Chig Okonkwo at 9.6 and the Buccaneers D/ST at 8.1. Christian still has CeeDee Lamb at 20.3, Trevor Lawrence at 18.4, DeVonta Smith at 16.7, George Kittle at 13.7, Chase Brown at 13.4, Travis Etienne Jr. at 13.3, Jameson Williams at 12.8, Brandon Aubrey at 10.4 and the Commanders D/ST at 4.7.\n\nFun MNF game so send picks. I want a first TD winner. Good luck players and happy Monday!"
+  "post": "Week 13 Monday Night Madness\n\nAll six matchups are final, so nothing is riding on Monday night.\n\nGGs\n\nUncut Cokerr vs RIPukachu\nAdam beat John 109.82 to 84.96.\n\nRunnin' Rezac vs A Slap in the Face\nLogan beat Isaac 149.64 to 115.32.\n\nThe Aura Farm vs Amon that inhaler\nChristian beat Grant 111.46 to 84.8.\n\nJoey Lunchbox vs Taylor Gang\nCJ beat Leif 91.76 to 91.48.\n\nFinding Nico vs PA Dive Your Way\nKaleb beat Mitchell 120.92 to 101.92.\n\nThe Basement Of KK vs Think I Heard A Bell\nPeter beat Noah 77.6 to 71.6.\n\nFun MNF game so send picks. I want a first TD winner. Good luck players and happy Monday!"
 }
