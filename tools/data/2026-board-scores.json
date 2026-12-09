@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "open_week": 13,
+ "open_week": 14,
  "scored_weeks": [
   1,
   2,
@@ -13,9 +13,46 @@
   9,
   10,
   11,
-  12
+  12,
+  13
  ],
  "rows": [
+  {
+   "owner": "Grant Sawyer",
+   "first": "Grant",
+   "total": 34,
+   "played": 3,
+   "hits": 10,
+   "pick_pts": 34,
+   "bonus": 0,
+   "best": 12,
+   "avg": 11.3,
+   "miss": 10.8
+  },
+  {
+   "owner": "Peter Lundquist",
+   "first": "Peter",
+   "total": 34,
+   "played": 3,
+   "hits": 9,
+   "pick_pts": 34,
+   "bonus": 0,
+   "best": 12,
+   "avg": 11.3,
+   "miss": 17.9
+  },
+  {
+   "owner": "CJ Woda",
+   "first": "CJ",
+   "total": 32,
+   "played": 3,
+   "hits": 9,
+   "pick_pts": 32,
+   "bonus": 0,
+   "best": 14,
+   "avg": 10.7,
+   "miss": 10.7
+  },
   {
    "owner": "Christian Massett",
    "first": "Christian",
@@ -41,6 +78,18 @@
    "miss": 16.3
   },
   {
+   "owner": "Adam Stockwell",
+   "first": "Adam",
+   "total": 26,
+   "played": 3,
+   "hits": 8,
+   "pick_pts": 26,
+   "bonus": 0,
+   "best": 11,
+   "avg": 8.7,
+   "miss": 12.15
+  },
+  {
    "owner": "John Lundquist",
    "first": "John",
    "total": 24,
@@ -51,42 +100,6 @@
    "best": 15,
    "avg": 12.0,
    "miss": 13.69
-  },
-  {
-   "owner": "Peter Lundquist",
-   "first": "Peter",
-   "total": 24,
-   "played": 2,
-   "hits": 6,
-   "pick_pts": 24,
-   "bonus": 0,
-   "best": 12,
-   "avg": 12.0,
-   "miss": 17.9
-  },
-  {
-   "owner": "CJ Woda",
-   "first": "CJ",
-   "total": 23,
-   "played": 2,
-   "hits": 6,
-   "pick_pts": 23,
-   "bonus": 0,
-   "best": 14,
-   "avg": 11.5,
-   "miss": 10.7
-  },
-  {
-   "owner": "Grant Sawyer",
-   "first": "Grant",
-   "total": 23,
-   "played": 2,
-   "hits": 7,
-   "pick_pts": 23,
-   "bonus": 0,
-   "best": 12,
-   "avg": 11.5,
-   "miss": 10.8
   },
   {
    "owner": "Noah Thesing",
@@ -111,18 +124,6 @@
    "best": 11,
    "avg": 10.0,
    "miss": 17.1
-  },
-  {
-   "owner": "Adam Stockwell",
-   "first": "Adam",
-   "total": 15,
-   "played": 2,
-   "hits": 4,
-   "pick_pts": 15,
-   "bonus": 0,
-   "best": 8,
-   "avg": 7.5,
-   "miss": 12.15
   },
   {
    "owner": "Mitchell Max",
