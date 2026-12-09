@@ -85,6 +85,35 @@
     return { total: Math.round(total * 100) / 100, lineup: lineup };
   }
 
+  /* Draft-order starting lineup vs. bench, for the in-progress sidebar only —
+     NOT how weekly scoring works (that re-optimizes per week off actual
+     points in bestLineup() above, regardless of draft order). This is purely
+     "have you filled your required slots yet" while picking. Fixed slots take
+     the first-drafted player at that position up to the required count;
+     leftover RB/WR/TE fill FLEX in draft order; everything else is bench. */
+  function draftProgress(roster) {
+    var have = {}, starters = [], flexPool = [], bench = [];
+    roster.forEach(function (p) {
+      var cap = R.starterSlots[p.pos] || 0;
+      if ((have[p.pos] || 0) < cap) {
+        starters.push({ p: p, slot: p.pos });
+        have[p.pos] = (have[p.pos] || 0) + 1;
+      } else if (FLEX_OK[p.pos]) {
+        flexPool.push(p);
+      } else {
+        bench.push(p);
+      }
+    });
+    var flexCap = R.starterSlots.FLEX || 0;
+    flexPool.forEach(function (p, i) {
+      if (i < flexCap) starters.push({ p: p, slot: "FLEX" });
+      else bench.push(p);
+    });
+    var order = { QB: 0, RB: 1, WR: 2, TE: 3, FLEX: 4, "D/ST": 5, K: 6 };
+    starters.sort(function (a, b) { return order[a.slot] - order[b.slot]; });
+    return { starters: starters, bench: bench };
+  }
+
   function unfilled(roster) {
     var have = {};
     roster.forEach(function (p) { have[p.pos] = (have[p.pos] || 0) + 1; });
@@ -184,12 +213,24 @@
     el("rd-pool").innerHTML = rows
       || '<tr><td colspan="7" class="empty">nobody matches that</td></tr>';
 
-    el("rd-roster").innerHTML = state.roster.length
-      ? state.roster.map(function (p) {
-          return "<li><b>" + p.n + "</b> <span>" + p.pos + " · " + p.pro
-               + "</span></li>";
-        }).join("")
-      : "<li class='empty'>no picks yet</li>";
+    if (state.roster.length) {
+      var prog = draftProgress(state.roster);
+      var li = function (p, slot) {
+        return "<li><b>" + p.n + "</b> <span>" + (slot || p.pos) + " · " + p.pro
+             + "</span></li>";
+      };
+      el("rd-roster").innerHTML =
+        '<li class="rd-roster-heading">Starting Lineup</li>'
+        + (prog.starters.length
+           ? prog.starters.map(function (x) { return li(x.p, x.slot); }).join("")
+           : "<li class='empty'>none yet — still filling required slots</li>")
+        + '<li class="rd-roster-heading">Bench</li>'
+        + (prog.bench.length
+           ? prog.bench.map(function (p) { return li(p); }).join("")
+           : "<li class='empty'>none yet</li>");
+    } else {
+      el("rd-roster").innerHTML = "<li class='empty'>no picks yet</li>";
+    }
   }
 
   function take(id) {
