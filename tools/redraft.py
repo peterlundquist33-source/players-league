@@ -90,7 +90,32 @@ def slot_info(doc, slot):
     raise SystemExit(f"no draft slot {slot} (expected 1-{len(doc['slots'])})")
 
 
+def resolved_bye(p):
+    """ESPN tags a bye week directly on offensive/K players, but its D/ST
+    player field is always null there — so for D/ST, derive it: a real bye is
+    the one week a team's defense has no NFL game at all, which shows up as
+    exactly one null week in a season that otherwise has none for that
+    player. If a player (any position) has more than one null week, that's
+    not a single bye and isn't labeled as one here — shown as unknown (None)
+    rather than guessed. Single source of truth for both the CLI and
+    tools/redraft_page.py — do not re-derive this elsewhere."""
+    if p["bye"] is not None:
+        return p["bye"]
+    null_weeks = [w for w, v in p["weekly"].items() if v is None]
+    return null_weeks[0] if len(null_weeks) == 1 else None
+
+
 # ------------------------------------------------------------------ lineups
+
+def own_average(p):
+    """A player's own average actual score, over weeks he has a real stat
+    line for. The only use is standing in for a K/D-ST null week below —
+    every drafted K/D-ST has at least one non-null week this season, so this
+    never needs a further fallback (checked directly against the data, not
+    assumed)."""
+    vals = [v for v in p["weekly"].values() if v is not None]
+    return round(sum(vals) / len(vals), 2) if vals else 0.0
+
 
 def best_lineup(players, week, starter_slots):
     """Highest-scoring legal lineup from `players` using their actual week points.
@@ -99,12 +124,25 @@ def best_lineup(players, week, starter_slots):
     taking the best remaining flex-eligible player is optimal, so this is exact
     (not a heuristic). Same shape league.py's _optimal uses for projections.
     Returns (total, [rows], n_null_starters).
+
+    K and D/ST are mandatory single-copy slots in this format: the real draft
+    pool only ever had 12 of each (one per real team), so there is no bench
+    depth to plan a bye around the way every other position has. On a null
+    week (a bye, or a week with no real NFL game at all) a K or D/ST scores
+    its OWN season average instead of a hard 0 — Peter's call, 2026-12-09.
+    Every other position still scores a hard 0 on a null week, same as
+    before: bench depth there is normal, and planning around a bye is the
+    point of having one.
     """
     rows = []
     for p in players:
         raw = p["weekly"].get(str(week))
-        rows.append({"player": p, "pts": 0.0 if raw is None else raw,
-                     "null": raw is None})
+        is_null = raw is None
+        if is_null and p["pos"] in ("K", "D/ST"):
+            pts = own_average(p)
+        else:
+            pts = 0.0 if is_null else raw
+        rows.append({"player": p, "pts": pts, "null": is_null})
 
     by_pos = {}
     for r in rows:
@@ -163,6 +201,9 @@ def simulate(doc, slot, roster):
     weeks = []
     for g in info["schedule"]:
         total, lineup, n_null = best_lineup(roster, g["week"], starter_slots)
+        zero_null = sum(1 for r in lineup
+                         if r["null"] and r["player"]["pos"] not in ("K", "D/ST"))
+        avg_null = n_null - zero_null
         weeks.append({
             "week": g["week"],
             "score": total,
@@ -176,6 +217,8 @@ def simulate(doc, slot, roster):
             "margin": round(total - g["opponent_score"], 2),
             "lineup": lineup,
             "null_starters": n_null,
+            "zero_null_starters": zero_null,
+            "avg_null_starters": avg_null,
         })
 
     w = sum(1 for x in weeks if x["result"] == "W")
@@ -200,6 +243,8 @@ def simulate(doc, slot, roster):
         "flipped": [{"week": x["week"], "from": x["real_result"],
                      "to": x["result"], "opponent": x["opponent"]} for x in flipped],
         "null_starter_weeks": sum(x["null_starters"] for x in weeks),
+        "zero_null_starter_weeks": sum(x["zero_null_starters"] for x in weeks),
+        "avg_null_starter_weeks": sum(x["avg_null_starters"] for x in weeks),
         "unfilled": unfilled_slots(roster, starter_slots),
         "weeks": weeks,
     }
@@ -357,9 +402,14 @@ def report(doc, sim, roster):
           f"{sim['worst_week']['score']}")
     print(f"weeks flipped     {len(sim['flipped'])}  "
           f"{[(f['week'], f['from'] + '->' + f['to']) for f in sim['flipped']]}")
-    if sim["null_starter_weeks"]:
-        print(f"null starters     {sim['null_starter_weeks']} starter-weeks had no "
-              "ESPN stat line (bye or no NFL game) and scored 0.0")
+    if sim["zero_null_starter_weeks"]:
+        print(f"null starters     {sim['zero_null_starter_weeks']} non-K/D-ST "
+              "starter-weeks had no ESPN stat line (bye or no NFL game) and "
+              "scored 0.0")
+    if sim["avg_null_starter_weeks"]:
+        print(f"null K/D-ST       {sim['avg_null_starter_weeks']} K/D-ST "
+              "starter-weeks had no stat line and scored that player's own "
+              "season average instead of 0.0")
 
 
 def main():
@@ -387,7 +437,8 @@ def main():
         for x in sim["weeks"]:
             x.pop("lineup", None)
         sim["roster"] = [{"name": p["name"], "pos": p["pos"], "pro": p["pro"],
-                          "player_id": p["player_id"], "overall": p["overall"]}
+                          "player_id": p["player_id"], "overall": p["overall"],
+                          "bye": resolved_bye(p)}
                          for p in roster]
         print(json.dumps(sim, indent=1))
     else:

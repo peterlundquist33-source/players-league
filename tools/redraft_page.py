@@ -16,6 +16,8 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "tools" / "data"
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import redraft  # noqa: E402  (resolved_bye is the single source of truth)
 
 
 def main():
@@ -26,7 +28,7 @@ def main():
     picks = [{
         "ov": p["overall"], "rd": p["round"], "slot": p["slot"],
         "id": p["player_id"], "n": p["name"], "pos": p["pos"], "pro": p["pro"],
-        "cr": p["consensus_rank"], "bye": p["bye"], "own": p["owner"],
+        "cr": p["consensus_rank"], "bye": redraft.resolved_bye(p), "own": p["owner"],
         # null stays null: the page must show "no game", not a fake 0
         "wk": [p["weekly"][str(w)] for w in weeks],
     } for p in doc["picks"]]

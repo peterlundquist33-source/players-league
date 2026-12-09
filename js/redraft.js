@@ -49,11 +49,22 @@
      Best legal lineup from the roster using actual points. With one FLEX,
      filling the fixed slots best-first then taking the best remaining
      flex-eligible player is exactly optimal (verified against brute force in
-     tools/verify_redraft.py). A week with no stat line scores 0 and is marked. */
+     tools/verify_redraft.py). A week with no stat line scores 0 and is
+     marked — except K/D-ST, which have no realistic bench depth in this
+     format (the real draft pool only ever had 12 of each) and score their
+     own season average on a null week instead. Peter's call, 2026-12-09;
+     must stay identical to own_average()/best_lineup() in tools/redraft.py. */
+  var KDST = { K: 1, "D/ST": 1 };
+  function ownAverage(p) {
+    var sum = 0, n = 0;
+    p.wk.forEach(function (v) { if (v !== null) { sum += v; n++; } });
+    return n ? Math.round((sum / n) * 100) / 100 : 0;
+  }
   function bestLineup(roster, wi) {
     var rows = roster.map(function (p) {
-      var raw = p.wk[wi];
-      return { p: p, pts: raw === null ? 0 : raw, isNull: raw === null };
+      var raw = p.wk[wi], isNull = raw === null;
+      var pts = isNull ? (KDST[p.pos] ? ownAverage(p) : 0) : raw;
+      return { p: p, pts: pts, isNull: isNull };
     });
     var byPos = {};
     rows.forEach(function (r) {
@@ -159,6 +170,16 @@
       nullStarters: weeks.reduce(function (s, x) {
         return s + x.lineup.filter(function (y) { return y.r.isNull; }).length;
       }, 0),
+      zeroNullStarters: weeks.reduce(function (s, x) {
+        return s + x.lineup.filter(function (y) {
+          return y.r.isNull && !KDST[y.r.p.pos];
+        }).length;
+      }, 0),
+      avgNullStarters: weeks.reduce(function (s, x) {
+        return s + x.lineup.filter(function (y) {
+          return y.r.isNull && KDST[y.r.p.pos];
+        }).length;
+      }, 0),
       unfilled: unfilled(roster)
     };
   }
@@ -217,7 +238,7 @@
       var prog = draftProgress(state.roster);
       var li = function (p, slot) {
         return "<li><b>" + p.n + "</b> <span>" + (slot || p.pos) + " · " + p.pro
-             + "</span></li>";
+             + " · bye " + (p.bye === null ? "—" : p.bye) + "</span></li>";
       };
       el("rd-roster").innerHTML =
         '<li class="rd-roster-heading">Starting Lineup</li>'
@@ -355,7 +376,7 @@
 
     el("rd-final").innerHTML = state.roster.map(function (p) {
       return "<li><b>" + p.n + "</b> <span>" + p.pos + " · " + p.pro
-        + "</span></li>";
+        + " · bye " + (p.bye === null ? "—" : p.bye) + "</span></li>";
     }).join("");
 
     var notes = [];
@@ -368,9 +389,16 @@
         + "unfilled: at the very last pick numbers the only player still "
         + "available was one this redraft had already taken.");
     }
-    if (sim.nullStarters) {
-      notes.push(sim.nullStarters + " starter-week(s) had no NFL game at all "
-        + "(a bye, or a player who was not on an NFL roster) and scored 0.0.");
+    if (sim.zeroNullStarters) {
+      notes.push(sim.zeroNullStarters + " non-K/D-ST starter-week(s) had no "
+        + "NFL game at all (a bye, or a player who was not on an NFL roster) "
+        + "and scored 0.0.");
+    }
+    if (sim.avgNullStarters) {
+      notes.push(sim.avgNullStarters + " K/D-ST starter-week(s) had no NFL "
+        + "game at all — scored that player's own season average instead "
+        + "of 0.0, since there's no realistic bench depth to plan a K/D-ST "
+        + "bye around in this format (only 12 of each were ever drafted).");
     }
     el("rd-notes").innerHTML = notes.length
       ? "<ul>" + notes.map(function (n) { return "<li>" + n + "</li>"; }).join("")

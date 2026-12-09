@@ -86,6 +86,15 @@ ck("page roster matches the Python bpa roster exactly, in pick order",
 ck("page shows the same hindsight record", headline.includes(py.record), true);
 ck("page shows the same real record", headline.includes(py.real_record), true);
 
+// Bye weeks: the final roster list must show each player's real bye, matching
+// the Python roster's own bye field (D/ST included — redraft_page.py derives
+// theirs since ESPN never tags a D/ST player with one).
+const finalText = doc.getElementById("rd-final").textContent;
+for (const p of py.roster) {
+  const want = p.bye === null ? "bye —" : `bye ${p.bye}`;
+  ck(`final roster shows ${p.name}'s bye (${want})`, finalText.includes(want), true);
+}
+
 const rows = [...doc.querySelectorAll("#rd-weeks tr")];
 ck("one row per completed week", rows.length, py.weeks.length);
 const pageWeeks = rows.map((r) => ({
@@ -121,9 +130,13 @@ if (Object.keys(py.unfilled).length) {
   ck("page discloses the unfillable starter slot(s)",
      Object.keys(py.unfilled).every((p) => notes.includes(p)), true);
 }
-if (py.null_starter_weeks) {
-  ck("page discloses the zero-scoring no-game starter weeks",
-     notes.includes(String(py.null_starter_weeks)), true);
+if (py.zero_null_starter_weeks) {
+  ck("page discloses the zero-scoring non-K/D-ST no-game starter weeks",
+     notes.includes(String(py.zero_null_starter_weeks)), true);
+}
+if (py.avg_null_starter_weeks) {
+  ck("page discloses the K/D-ST no-game starter weeks scored via season average",
+     notes.includes(String(py.avg_null_starter_weeks)), true);
 }
 
 console.log("\nAuto-pick path");

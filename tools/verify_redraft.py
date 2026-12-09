@@ -303,11 +303,18 @@ ck("starter slot shape", slots,
 
 
 def brute_force_best(roster, week):
-    """Max score over every legal lineup. Exponential but tiny at 16 players."""
+    """Max score over every legal lineup. Exponential but tiny at 16 players.
+
+    Must apply the same K/D-ST null-week substitution as best_lineup(), or
+    this stops being an independent check of the same arithmetic."""
     pts = {}
     for p in roster:
         v = p["weekly"].get(str(week))
-        pts[p["player_id"]] = 0.0 if v is None else v
+        if v is None:
+            pts[p["player_id"]] = (redraft.own_average(p)
+                                    if p["pos"] in ("K", "D/ST") else 0.0)
+        else:
+            pts[p["player_id"]] = v
     by_pos = collections.defaultdict(list)
     for p in roster:
         by_pos[p["pos"]].append(p)
@@ -354,8 +361,29 @@ for w in (1, 6, 8, 13):
            for r in lineup if r["slot"] != "FLEX"), True)
     ck(f"week {w}: lineup total is the sum of its starters' actuals",
        mine, round(sum(r["pts"] for r in lineup), 2))
-    ck(f"week {w}: a null week scored 0.0, not dropped",
-       all(r["pts"] == 0.0 for r in lineup if r["null"]), True)
+    ck(f"week {w}: a non-K/D-ST null week scored 0.0, not dropped",
+       all(r["pts"] == 0.0 for r in lineup
+           if r["null"] and r["player"]["pos"] not in ("K", "D/ST")), True)
+    ck(f"week {w}: a K/D-ST null week scored that player's own average, not 0.0",
+       all(r["pts"] == redraft.own_average(r["player"]) for r in lineup
+           if r["null"] and r["player"]["pos"] in ("K", "D/ST")), True)
+
+# Independently re-derive one specific K's own average from raw weekly data
+# (not by calling own_average again) and confirm it matches, and that his
+# actual null week was scored with it.
+_kicker = next(p for p in roster if p["pos"] == "K")
+_vals = [v for v in _kicker["weekly"].values() if v is not None]
+_expected_avg = round(sum(_vals) / len(_vals), 2)
+ck(f"{_kicker['name']}'s own-average is independently reproducible",
+   redraft.own_average(_kicker), _expected_avg)
+_null_week = next((w for w, v in _kicker["weekly"].items() if v is None), None)
+if _null_week is not None:
+    _, _lineup, _ = redraft.best_lineup(roster, int(_null_week), slots)
+    _row = next(r for r in _lineup if r["player"]["player_id"] == _kicker["player_id"])
+    ck(f"{_kicker['name']}'s null week {_null_week} scored his own average in the lineup",
+       _row["pts"], _expected_avg)
+else:
+    print(f"  (skipped: {_kicker['name']} has no null week in this roster's schedule)")
 
 
 # -------------------------------------------------------------- the simulation
