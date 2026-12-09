@@ -62,12 +62,46 @@ def draft_player_ids(season):
     return picks
 
 
-def fetch_player_stats(season, player_ids):
-    """kona_player_info for an explicit id list -> {pid: raw player dict}."""
-    flt = {"players": {"filterIds": {"value": list(player_ids)},
-                       "limit": len(player_ids) + 50}}
-    d = espn(["kona_player_info"], season, fantasy_filter=flt)
-    return {p["id"]: p["player"] for p in d.get("players", [])}
+def _rows(d):
+    return {r["id"]: r["player"] for r in d.get("players", []) if r.get("player")}
+
+
+# Candidate filter shapes, cheapest/most-proven first. sources._espn_players
+# already proves the limit+sortDraftRanks shape works against this league.
+VARIANTS = [
+    ("playercard+filterIds", ["kona_playercard"],
+     lambda ids: {"players": {"filterIds": {"value": ids}}}),
+    ("player_info+sortDraftRanks(1000)", ["kona_player_info"],
+     lambda ids: {"players": {"limit": 1000,
+                              "sortDraftRanks": {"sortPriority": 1, "sortAsc": True,
+                                                 "value": "PPR"}}}),
+    ("player_info+filterIds", ["kona_player_info"],
+     lambda ids: {"players": {"filterIds": {"value": ids},
+                              "limit": len(ids) + 50}}),
+]
+
+
+def probe_variants(season, player_ids, weeks):
+    """Try each filter shape; report which returns weekly actuals. -> best {pid: player}"""
+    ids = list(player_ids)
+    best, best_name, best_cov = {}, None, -1
+    for name, views, mk in VARIANTS:
+        try:
+            d = espn(views, season, fantasy_filter=mk(ids))
+        except SystemExit as e:
+            print(f"  {name:<34} FAILED: {e}")
+            continue
+        got = _rows(d)
+        mine = {pid: p for pid, p in got.items() if pid in set(ids)}
+        cov = sum(1 for pid in ids
+                  for w in weeks if w in weekly_actuals(mine.get(pid, {})))
+        total = len(ids) * len(weeks)
+        print(f"  {name:<34} {len(got):>4} rows, {len(mine):>3}/{len(ids)} mine, "
+              f"weekly-actual cells {cov}/{total}")
+        if cov > best_cov:
+            best, best_name, best_cov = mine, name, cov
+    print(f"  -> using: {best_name}")
+    return best
 
 
 def weekly_actuals(player):
@@ -92,8 +126,8 @@ def main():
     print(f"{len(picks)} real draft picks")
 
     ids = [p[2] for p in picks]
-    players = fetch_player_stats(season, ids)
-    print(f"kona_player_info returned {len(players)} of {len(ids)} requested ids")
+    print("\n--- filter-shape probe ---")
+    players = probe_variants(season, ids, weeks)
     missing_ids = [p for p in picks if p[2] not in players]
     if missing_ids:
         print("  NOT RETURNED:", [(p[0], p[3]) for p in missing_ids])
