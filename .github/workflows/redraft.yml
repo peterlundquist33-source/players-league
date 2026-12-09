@@ -14,9 +14,8 @@ on:
         description: "season year"
         default: "2026"
       probe:
-        description: "run the ESPN data-coverage probe instead of the export"
-        type: boolean
-        default: false
+        description: "diagnostic instead of export: 1 = coverage, 2 = raw stat shapes"
+        default: ""
 
 permissions:
   contents: write
@@ -35,8 +34,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Probe
-        if: ${{ github.event.inputs.probe == 'true' }}
+      - name: Probe (coverage)
+        if: ${{ github.event.inputs.probe == '1' }}
         env:
           FANTASYPROS_API_KEY: ${{ secrets.FANTASYPROS_API_KEY }}
           ESPN_S2: ${{ secrets.ESPN_S2 }}
@@ -44,8 +43,17 @@ jobs:
           LEAGUE_ID: ${{ secrets.LEAGUE_ID }}
         run: python3 tools/redraft_probe.py "${{ github.event.inputs.season || '2026' }}"
 
+      - name: Probe (raw stat shapes)
+        if: ${{ github.event.inputs.probe == '2' }}
+        env:
+          FANTASYPROS_API_KEY: ${{ secrets.FANTASYPROS_API_KEY }}
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+          LEAGUE_ID: ${{ secrets.LEAGUE_ID }}
+        run: python3 tools/redraft_probe2.py "${{ github.event.inputs.season || '2026' }}"
+
       - name: Export
-        if: ${{ github.event.inputs.probe != 'true' }}
+        if: ${{ github.event.inputs.probe == '' }}
         env:
           FANTASYPROS_API_KEY: ${{ secrets.FANTASYPROS_API_KEY }}
           ESPN_S2: ${{ secrets.ESPN_S2 }}
@@ -54,7 +62,7 @@ jobs:
         run: python3 tools/redraft_export.py "${{ github.event.inputs.season || '2026' }}"
 
       - name: Commit & push if changed
-        if: ${{ github.event.inputs.probe != 'true' }}
+        if: ${{ github.event.inputs.probe == '' }}
         run: |
           if [ -n "$(git status --porcelain tools/data)" ]; then
             git config user.name  "players-league-bot"
