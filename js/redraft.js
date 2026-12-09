@@ -167,8 +167,6 @@
     el("rd-pickhdr").textContent =
       "Round " + meta.rd + ", overall " + ov;
     el("rd-poolcount").textContent = pool.length + " still on the board";
-    el("rd-reallytook").textContent =
-      state.info ? "" : "";
 
     var q = (el("rd-search").value || "").toLowerCase();
     var shown = pool.filter(function (p) {
@@ -187,7 +185,7 @@
       || '<tr><td colspan="7" class="empty">nobody matches that</td></tr>';
 
     el("rd-roster").innerHTML = state.roster.length
-      ? state.roster.map(function (p, i) {
+      ? state.roster.map(function (p) {
           return "<li><b>" + p.n + "</b> <span>" + p.pos + " · " + p.pro
                + "</span></li>";
         }).join("")
