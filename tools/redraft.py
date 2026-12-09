@@ -386,6 +386,9 @@ def main():
     if a.json:
         for x in sim["weeks"]:
             x.pop("lineup", None)
+        sim["roster"] = [{"name": p["name"], "pos": p["pos"], "pro": p["pro"],
+                          "player_id": p["player_id"], "overall": p["overall"]}
+                         for p in roster]
         print(json.dumps(sim, indent=1))
     else:
         report(doc, sim, roster)
