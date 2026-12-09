@@ -31,6 +31,7 @@ NAV = [
         ("history.html", "History"),
         ("awards.html", "Awards"),
         ("trades.html", "Trades"),
+        ("redraftables.html", "Redraftables"),
     ]),
 ]
 
@@ -57,6 +58,8 @@ PAGES = {
                       "Weekly power rankings plus simulated playoff and Dress odds, refreshed every Tuesday."),
     "draft-grades.html": ("Draft Grades — Players League",
                           "Every roster graded against fixed positional benchmarks on a five-source consensus."),
+    "redraftables.html": ("Redraftables — Players League",
+                          "Redraft any 2026 draft slot with full hindsight, then replay that team's real season with your alternate roster."),
     "trades.html": ("Trades — Players League",
                     "Every trade this season, graded at the time on FantasyPros value and tracked since."),
     "matchups/index.html": ("Matchups — Players League",
@@ -245,7 +248,12 @@ def stamp(path):
 
 STATIC = ["home.html", "teams.html", "awards.html", "history.html",
           "analytics.html", "weekend.html", "rankings.html", "draft-grades.html",
-          "matchups/index.html", "podcast.html", "trades.html"]
+          "matchups/index.html", "podcast.html", "trades.html",
+          # board.html is deliberately absent: board.py generates it and passes
+          # its own title/desc to head(), so stamping it here would replace that
+          # with the generic fallback. It already calls nav(), so it picks up
+          # nav changes on its next run.
+          "redraftables.html"]
 
 
 def stamp_all(extra=()):
