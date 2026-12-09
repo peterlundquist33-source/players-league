@@ -29,17 +29,23 @@ def _get(name):
 ESPN_HOST = "https://lm-api-reads.fantasy.espn.com"
 
 
-def espn(views, season, scoring_period=None):
+def espn(views, season, scoring_period=None, fantasy_filter=None):
+    """Fetch league views. `fantasy_filter` is a dict sent as the x-fantasy-filter
+    header — needed by kona_player_info to select players (e.g. free agents, who
+    appear on no roster view at all)."""
     league = _get("LEAGUE_ID")
     q = "&".join(f"view={v}" for v in views)
     if scoring_period is not None:
         q += f"&scoringPeriodId={scoring_period}"
     url = f"{ESPN_HOST}/apis/v3/games/ffl/seasons/{season}/segments/0/leagues/{league}?{q}"
-    req = urllib.request.Request(url, headers={
+    headers = {
         "Cookie": f'espn_s2={_get("ESPN_S2")}; SWID={_get("ESPN_SWID")}',
         "User-Agent": "Mozilla/5.0 (players-league-bot)",
         "Accept": "application/json",
-    })
+    }
+    if fantasy_filter is not None:
+        headers["x-fantasy-filter"] = json.dumps(fantasy_filter)
+    req = urllib.request.Request(url, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=45) as r:
             return json.load(r)
