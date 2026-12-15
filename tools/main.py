@@ -339,6 +339,8 @@ def run_probe(season, week=None):
             print("side keys:", sorted(h.keys()))
             print("side scalars:", {k: v for k, v in h.items() if not isinstance(v, (dict, list))})
             break
+    tiers = [s.get("playoffTierType") for s in d.get("schedule", []) if s.get("matchupPeriodId") == (week or cur)]
+    print("week", week or cur, "playoffTierType values:", tiers)
 
 
 def run_render(season):
