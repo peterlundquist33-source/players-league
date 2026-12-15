@@ -134,7 +134,13 @@ def build(season, week=None, phase=None):
     if not slot_counts:  # sensible default if settings view is thin
         slot_counts = {"QB": 1, "RB": 2, "WR": 2, "TE": 1, "FLEX": 1, "K": 1, "D/ST": 1}
 
-    games = [s for s in d.get("schedule", []) if s.get("matchupPeriodId") == week]
+    # Playoff weeks carry both the real bracket (playoffTierType "WINNERS_BRACKET")
+    # and the toilet-bowl consolation ladder ("LOSERS_CONSOLATION_LADDER") in the
+    # same matchupPeriodId. Regular-season games have playoffTierType None/"NONE".
+    # Only the real bracket (or regular season) gets previewed/recapped here.
+    games = [s for s in d.get("schedule", [])
+             if s.get("matchupPeriodId") == week
+             and s.get("playoffTierType") in (None, "NONE", "WINNERS_BRACKET")]
     scoring_period = week  # regular season: 1:1 with matchup period
 
     matchups = []
