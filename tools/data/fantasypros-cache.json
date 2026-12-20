@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetched_at": "2026-12-20T11:36:23.639221+00:00",
+ "fetched_at": "2026-12-20T16:47:41.018082+00:00",
  "fantasypros_authenticated": true,
  "players": [
   {
@@ -269,10 +269,10 @@
     "espn": 23,
     "adp": 170.0,
     "fantasypros": 30,
-    "fantasycalc": 18,
+    "fantasycalc": 17,
     "sleeper": 32
    },
-   "consensus_rank": 54.6,
+   "consensus_rank": 54.4,
    "sources": 5
   },
   {
@@ -378,23 +378,6 @@
    "sources": 5
   },
   {
-   "name": "Tee Higgins",
-   "pos": "WR",
-   "pro": "CIN",
-   "adp": 170.0,
-   "bye": "6",
-   "pos_rank": "WR12",
-   "ranks": {
-    "espn": 42,
-    "adp": 170.0,
-    "fantasypros": 21,
-    "fantasycalc": 17,
-    "sleeper": 46
-   },
-   "consensus_rank": 59.2,
-   "sources": 5
-  },
-  {
    "name": "Puka Nacua",
    "pos": "WR",
    "pro": "LAR",
@@ -408,6 +391,23 @@
    },
    "consensus_rank": 59.3,
    "sources": 3
+  },
+  {
+   "name": "Tee Higgins",
+   "pos": "WR",
+   "pro": "CIN",
+   "adp": 170.0,
+   "bye": "6",
+   "pos_rank": "WR12",
+   "ranks": {
+    "espn": 42,
+    "adp": 170.0,
+    "fantasypros": 21,
+    "fantasycalc": 18,
+    "sleeper": 46
+   },
+   "consensus_rank": 59.4,
+   "sources": 5
   },
   {
    "name": "Omarion Hampton",
@@ -690,10 +690,10 @@
     "espn": 41,
     "adp": 170.0,
     "fantasypros": 52,
-    "fantasycalc": 62,
+    "fantasycalc": 60,
     "sleeper": 45
    },
-   "consensus_rank": 74.0,
+   "consensus_rank": 73.6,
    "sources": 5
   },
   {
@@ -826,10 +826,10 @@
     "espn": 39,
     "adp": 170.0,
     "fantasypros": 67,
-    "fantasycalc": 74,
+    "fantasycalc": 73,
     "sleeper": 50
    },
-   "consensus_rank": 80.0,
+   "consensus_rank": 79.8,
    "sources": 5
   },
   {
@@ -1029,10 +1029,10 @@
     "espn": 85,
     "adp": 170.0,
     "fantasypros": 62,
-    "fantasycalc": 61,
+    "fantasycalc": 62,
     "sleeper": 47
    },
-   "consensus_rank": 85.0,
+   "consensus_rank": 85.2,
    "sources": 5
   },
   {
@@ -1135,23 +1135,6 @@
    "sources": 3
   },
   {
-   "name": "Trevor Lawrence",
-   "pos": "QB",
-   "pro": "JAX",
-   "adp": 170.0,
-   "bye": "7",
-   "pos_rank": "QB8",
-   "ranks": {
-    "espn": 113,
-    "adp": 170.0,
-    "fantasypros": 65,
-    "fantasycalc": 60,
-    "sleeper": 58
-   },
-   "consensus_rank": 93.2,
-   "sources": 5
-  },
-  {
    "name": "Blake Corum",
    "pos": "RB",
    "pro": "LAR",
@@ -1179,10 +1162,27 @@
     "espn": 43,
     "adp": 170.0,
     "fantasypros": 123,
-    "fantasycalc": 84,
+    "fantasycalc": 83,
     "sleeper": 48
    },
-   "consensus_rank": 93.6,
+   "consensus_rank": 93.4,
+   "sources": 5
+  },
+  {
+   "name": "Trevor Lawrence",
+   "pos": "QB",
+   "pro": "JAX",
+   "adp": 170.0,
+   "bye": "7",
+   "pos_rank": "QB8",
+   "ranks": {
+    "espn": 113,
+    "adp": 170.0,
+    "fantasypros": 65,
+    "fantasycalc": 61,
+    "sleeper": 58
+   },
+   "consensus_rank": 93.4,
    "sources": 5
   },
   {
@@ -1744,10 +1744,10 @@
     "espn": 218,
     "adp": 170.0,
     "fantasypros": 79,
-    "fantasycalc": 90,
+    "fantasycalc": 87,
     "sleeper": 81
    },
-   "consensus_rank": 127.6,
+   "consensus_rank": 127.0,
    "sources": 5
   },
   {
@@ -1845,27 +1845,10 @@
     "espn": 152,
     "adp": 170.0,
     "fantasypros": 63,
-    "fantasycalc": 83,
+    "fantasycalc": 84,
     "sleeper": 199
    },
-   "consensus_rank": 133.4,
-   "sources": 5
-  },
-  {
-   "name": "Deebo Samuel Sr.",
-   "pos": "WR",
-   "pro": "SF",
-   "adp": 170.0,
-   "bye": "8",
-   "pos_rank": "WR32",
-   "ranks": {
-    "espn": 158,
-    "adp": 170.0,
-    "fantasypros": 64,
-    "fantasycalc": 87,
-    "sleeper": 193
-   },
-   "consensus_rank": 134.4,
+   "consensus_rank": 133.6,
    "sources": 5
   },
   {
@@ -1882,6 +1865,23 @@
    },
    "consensus_rank": 135.0,
    "sources": 3
+  },
+  {
+   "name": "Deebo Samuel Sr.",
+   "pos": "WR",
+   "pro": "SF",
+   "adp": 170.0,
+   "bye": "8",
+   "pos_rank": "WR32",
+   "ranks": {
+    "espn": 158,
+    "adp": 170.0,
+    "fantasypros": 64,
+    "fantasycalc": 90,
+    "sleeper": 193
+   },
+   "consensus_rank": 135.0,
+   "sources": 5
   },
   {
    "name": "Jordan Mason",
@@ -1959,10 +1959,10 @@
     "espn": 174,
     "adp": 170.0,
     "fantasypros": 107,
-    "fantasycalc": 138,
+    "fantasycalc": 139,
     "sleeper": 102
    },
-   "consensus_rank": 138.2,
+   "consensus_rank": 138.4,
    "sources": 5
   },
   {
@@ -1993,10 +1993,10 @@
     "espn": 194,
     "adp": 170.0,
     "fantasypros": 85,
-    "fantasycalc": 73,
+    "fantasycalc": 74,
     "sleeper": 188
    },
-   "consensus_rank": 142.0,
+   "consensus_rank": 142.2,
    "sources": 5
   },
   {
@@ -2310,10 +2310,10 @@
     "espn": 189,
     "adp": 170.0,
     "fantasypros": 160,
-    "fantasycalc": 120,
+    "fantasycalc": 119,
     "sleeper": 190
    },
-   "consensus_rank": 165.8,
+   "consensus_rank": 165.6,
    "sources": 5
   },
   {
@@ -2327,10 +2327,10 @@
     "espn": 288,
     "adp": 170.0,
     "fantasypros": 114,
-    "fantasycalc": 114,
+    "fantasycalc": 115,
     "sleeper": 143
    },
-   "consensus_rank": 165.8,
+   "consensus_rank": 166.0,
    "sources": 5
   },
   {
@@ -2663,10 +2663,10 @@
     "espn": 219,
     "adp": 170.0,
     "fantasypros": 119,
-    "fantasycalc": 139,
+    "fantasycalc": 138,
     "sleeper": 286
    },
-   "consensus_rank": 186.6,
+   "consensus_rank": 186.4,
    "sources": 5
   },
   {
@@ -2680,10 +2680,10 @@
     "espn": 389,
     "adp": 170.0,
     "fantasypros": 110,
-    "fantasycalc": 119,
+    "fantasycalc": 120,
     "sleeper": 152
    },
-   "consensus_rank": 188.0,
+   "consensus_rank": 188.2,
    "sources": 5
   },
   {
@@ -2827,10 +2827,10 @@
     "espn": 292,
     "adp": 170.0,
     "fantasypros": 161,
-    "fantasycalc": 118,
+    "fantasycalc": 117,
     "sleeper": 239
    },
-   "consensus_rank": 196.0,
+   "consensus_rank": 195.8,
    "sources": 5
   },
   {
@@ -3221,6 +3221,23 @@
    "sources": 5
   },
   {
+   "name": "Sean Tucker",
+   "pos": "RB",
+   "pro": "TB",
+   "adp": 170.0,
+   "bye": "10",
+   "pos_rank": "RB46",
+   "ranks": {
+    "espn": 354,
+    "adp": 170.0,
+    "fantasypros": 184,
+    "fantasycalc": 113,
+    "sleeper": 231
+   },
+   "consensus_rank": 210.4,
+   "sources": 5
+  },
+  {
    "name": "Chiefs D/ST",
    "pos": "D/ST",
    "pro": "KC",
@@ -3233,23 +3250,6 @@
    },
    "consensus_rank": 210.5,
    "sources": 2
-  },
-  {
-   "name": "Sean Tucker",
-   "pos": "RB",
-   "pro": "TB",
-   "adp": 170.0,
-   "bye": "10",
-   "pos_rank": "RB46",
-   "ranks": {
-    "espn": 354,
-    "adp": 170.0,
-    "fantasypros": 184,
-    "fantasycalc": 115,
-    "sleeper": 231
-   },
-   "consensus_rank": 210.8,
-   "sources": 5
   },
   {
    "name": "Chargers D/ST",
@@ -3363,23 +3363,6 @@
    "sources": 4
   },
   {
-   "name": "Justice Hill",
-   "pos": "RB",
-   "pro": "BAL",
-   "adp": 170.0,
-   "bye": "13",
-   "pos_rank": "RB44",
-   "ranks": {
-    "espn": 289,
-    "adp": 170.0,
-    "fantasypros": 175,
-    "fantasycalc": 117,
-    "sleeper": 347
-   },
-   "consensus_rank": 219.6,
-   "sources": 5
-  },
-  {
    "name": "Najee Harris",
    "pos": "RB",
    "pro": "FA",
@@ -3393,6 +3376,23 @@
    },
    "consensus_rank": 219.7,
    "sources": 3
+  },
+  {
+   "name": "Justice Hill",
+   "pos": "RB",
+   "pro": "BAL",
+   "adp": 170.0,
+   "bye": "13",
+   "pos_rank": "RB44",
+   "ranks": {
+    "espn": 289,
+    "adp": 170.0,
+    "fantasypros": 175,
+    "fantasycalc": 118,
+    "sleeper": 347
+   },
+   "consensus_rank": 219.8,
+   "sources": 5
   },
   {
    "name": "Gunnar Helm",
@@ -3907,10 +3907,10 @@
     "espn": 451,
     "adp": 170.0,
     "fantasypros": 113,
-    "fantasycalc": 153,
+    "fantasycalc": 152,
     "sleeper": 355
    },
-   "consensus_rank": 248.4,
+   "consensus_rank": 248.2,
    "sources": 5
   },
   {
@@ -4542,10 +4542,10 @@
     "espn": 419,
     "adp": 170.0,
     "fantasypros": 143,
-    "fantasycalc": 130,
+    "fantasycalc": 131,
     "sleeper": 773
    },
-   "consensus_rank": 327.0,
+   "consensus_rank": 327.2,
    "sources": 5
   },
   {
@@ -4672,10 +4672,10 @@
     "espn": 407,
     "adp": 170.0,
     "fantasypros": 196,
-    "fantasycalc": 113,
+    "fantasycalc": 114,
     "sleeper": 1224
    },
-   "consensus_rank": 422.0,
+   "consensus_rank": 422.2,
    "sources": 5
   },
   {
