@@ -8,39 +8,39 @@
      {
       "name": "Dak Prescott",
       "pos": "QB",
-      "rank": 62,
-      "value": 10.2
+      "rank": 67,
+      "value": 9.4
      },
      {
       "name": "Jordan Mason",
       "pos": "RB",
-      "rank": 135,
-      "value": 2.8
+      "rank": 136,
+      "value": 2.7
      }
     ],
-    "value": 12.9
+    "value": 12.1
    },
    "Peter": {
     "players": [
      {
       "name": "Josh Jacobs",
       "pos": "RB",
-      "rank": 52,
-      "value": 13.7
+      "rank": 42,
+      "value": 17.7
      },
      {
       "name": "Chris Brooks",
       "pos": "RB",
-      "rank": 356,
+      "rank": 292,
       "value": 0.5
      }
     ],
-    "value": 14.2
+    "value": 18.2
    }
   },
-  "winner": null,
-  "margin": 1.3,
-  "grade": "EVEN"
+  "winner": "Peter",
+  "margin": 6.1,
+  "grade": "SLIGHT EDGE"
  },
  {
   "id": "bd5ad126-f34b-47b5-ac5f-2360c12a4c5c",
@@ -51,26 +51,26 @@
      {
       "name": "Patrick Mahomes",
       "pos": "QB",
-      "rank": 60,
-      "value": 10.5
+      "rank": 58,
+      "value": 11.3
      }
     ],
-    "value": 10.5
+    "value": 11.3
    },
    "Leif": {
     "players": [
      {
       "name": "Mike Evans",
       "pos": "WR",
-      "rank": 44,
-      "value": 16.9
+      "rank": 45,
+      "value": 16.5
      }
     ],
-    "value": 16.9
+    "value": 16.5
    }
   },
   "winner": "Leif",
-  "margin": 6.4,
+  "margin": 5.2,
   "grade": "SLIGHT EDGE"
  },
  {
@@ -82,39 +82,39 @@
      {
       "name": "Saquon Barkley",
       "pos": "RB",
-      "rank": 97,
-      "value": 5.0
+      "rank": 69,
+      "value": 9.2
      },
      {
       "name": "J.K. Dobbins",
       "pos": "RB",
-      "rank": 199,
-      "value": 1.5
+      "rank": 195,
+      "value": 1.6
      }
     ],
-    "value": 6.5
+    "value": 10.7
    },
    "Logan": {
     "players": [
      {
       "name": "Jaylen Warren",
       "pos": "RB",
-      "rank": 38,
-      "value": 19.3
+      "rank": 50,
+      "value": 14.5
      },
      {
       "name": "DK Metcalf",
       "pos": "WR",
-      "rank": 75,
-      "value": 8.2
+      "rank": 71,
+      "value": 8.8
      }
     ],
-    "value": 27.6
+    "value": 23.4
    }
   },
   "winner": "Logan",
-  "margin": 21.1,
-  "grade": "CLEAR WIN"
+  "margin": 12.7,
+  "grade": "SLIGHT EDGE"
  },
  {
   "id": "42ea53b8-c7c5-40c2-a874-2045f4dd9922",
@@ -125,26 +125,26 @@
      {
       "name": "Juwan Johnson",
       "pos": "TE",
-      "rank": 152,
-      "value": 2.0
+      "rank": 133,
+      "value": 2.8
      }
     ],
-    "value": 2.0
+    "value": 2.8
    },
    "Grant": {
     "players": [
      {
       "name": "Quinshon Judkins",
       "pos": "RB",
-      "rank": 109,
-      "value": 4.0
+      "rank": 123,
+      "value": 3.3
      }
     ],
-    "value": 4.0
+    "value": 3.3
    }
   },
   "winner": null,
-  "margin": 2.0,
+  "margin": 0.5,
   "grade": "EVEN"
  },
  {
@@ -156,7 +156,7 @@
      {
       "name": "Emanuel Wilson",
       "pos": "RB",
-      "rank": 195,
+      "rank": 194,
       "value": 1.6
      },
      {
@@ -168,32 +168,32 @@
      {
       "name": "DK Metcalf",
       "pos": "WR",
-      "rank": 75,
-      "value": 8.2
+      "rank": 71,
+      "value": 8.8
      }
     ],
-    "value": 10.3
+    "value": 10.9
    },
    "Logan": {
     "players": [
      {
       "name": "Joe Burrow",
       "pos": "QB",
-      "rank": 26,
-      "value": 28.5
+      "rank": 25,
+      "value": 30.0
      },
      {
       "name": "Zach Charbonnet",
       "pos": "RB",
-      "rank": 20,
-      "value": 37.5
+      "rank": 28,
+      "value": 25.5
      }
     ],
-    "value": 66.0
+    "value": 55.5
    }
   },
   "winner": "Logan",
-  "margin": 55.7,
+  "margin": 44.6,
   "grade": "ROBBERY"
  },
  {
@@ -205,26 +205,26 @@
      {
       "name": "Patrick Mahomes",
       "pos": "QB",
-      "rank": 60,
-      "value": 10.5
+      "rank": 58,
+      "value": 11.3
      }
     ],
-    "value": 10.5
+    "value": 11.3
    },
    "Noah": {
     "players": [
      {
       "name": "Jaylen Waddle",
       "pos": "WR",
-      "rank": 76,
-      "value": 8.1
+      "rank": 70,
+      "value": 9.0
      }
     ],
-    "value": 8.1
+    "value": 9.0
    }
   },
   "winner": null,
-  "margin": 2.4,
+  "margin": 2.3,
   "grade": "EVEN"
  },
  {
@@ -236,27 +236,27 @@
      {
       "name": "Brock Bowers",
       "pos": "TE",
-      "rank": 27,
-      "value": 27.0
+      "rank": 22,
+      "value": 34.5
      }
     ],
-    "value": 27.0
+    "value": 34.5
    },
    "John": {
     "players": [
      {
       "name": "Tee Higgins",
       "pos": "WR",
-      "rank": 22,
-      "value": 34.5
+      "rank": 19,
+      "value": 39.0
      }
     ],
-    "value": 34.5
+    "value": 39.0
    }
   },
-  "winner": "John",
-  "margin": 7.5,
-  "grade": "SLIGHT EDGE"
+  "winner": null,
+  "margin": 4.5,
+  "grade": "EVEN"
  },
  {
   "id": "73f5c968-d39c-439c-9a7c-0ca2144afc19",
@@ -267,44 +267,44 @@
      {
       "name": "Antonio Williams",
       "pos": "WR",
-      "rank": 119,
-      "value": 3.5
+      "rank": 115,
+      "value": 3.8
      },
      {
       "name": "Sam LaPorta",
       "pos": "TE",
-      "rank": 103,
-      "value": 4.3
+      "rank": 102,
+      "value": 4.4
      },
      {
       "name": "Jayden Daniels",
       "pos": "QB",
-      "rank": 93,
-      "value": 5.5
+      "rank": 121,
+      "value": 3.5
      }
     ],
-    "value": 13.4
+    "value": 11.6
    },
    "Adam": {
     "players": [
      {
       "name": "Colston Loveland",
       "pos": "TE",
-      "rank": 123,
-      "value": 3.3
+      "rank": 147,
+      "value": 2.1
      },
      {
       "name": "Mike Washington Jr.",
       "pos": "RB",
-      "rank": 184,
-      "value": 1.7
+      "rank": 174,
+      "value": 1.8
      }
     ],
-    "value": 5.0
+    "value": 3.9
    }
   },
   "winner": "Noah",
-  "margin": 8.4,
+  "margin": 7.7,
   "grade": "SLIGHT EDGE"
  },
  {
@@ -316,27 +316,27 @@
      {
       "name": "Jaylen Warren",
       "pos": "RB",
-      "rank": 38,
-      "value": 19.3
+      "rank": 50,
+      "value": 14.5
      }
     ],
-    "value": 19.3
+    "value": 14.5
    },
    "Logan": {
     "players": [
      {
       "name": "Josh Jacobs",
       "pos": "RB",
-      "rank": 52,
-      "value": 13.7
+      "rank": 42,
+      "value": 17.7
      }
     ],
-    "value": 13.7
+    "value": 17.7
    }
   },
-  "winner": "Peter",
-  "margin": 5.6,
-  "grade": "SLIGHT EDGE"
+  "winner": null,
+  "margin": 3.2,
+  "grade": "EVEN"
  },
  {
   "id": "135d57c2-0468-4fb9-ab13-50f768fbf450",
@@ -347,27 +347,27 @@
      {
       "name": "Jeremiyah Love",
       "pos": "RB",
-      "rank": 94,
-      "value": 5.4
+      "rank": 73,
+      "value": 8.6
      }
     ],
-    "value": 5.4
+    "value": 8.6
    },
    "Logan": {
     "players": [
      {
       "name": "Quinshon Judkins",
       "pos": "RB",
-      "rank": 109,
-      "value": 4.0
+      "rank": 123,
+      "value": 3.3
      }
     ],
-    "value": 4.0
+    "value": 3.3
    }
   },
-  "winner": null,
-  "margin": 1.4,
-  "grade": "EVEN"
+  "winner": "Grant",
+  "margin": 5.3,
+  "grade": "SLIGHT EDGE"
  },
  {
   "id": "8b16dee0-83f2-4fe5-a075-98cea6302ccc",
@@ -378,26 +378,26 @@
      {
       "name": "Kyren Williams",
       "pos": "RB",
-      "rank": 108,
-      "value": 4.1
+      "rank": 105,
+      "value": 4.2
      }
     ],
-    "value": 4.1
+    "value": 4.2
    },
    "John": {
     "players": [
      {
       "name": "Garrett Wilson",
       "pos": "WR",
-      "rank": 39,
-      "value": 18.9
+      "rank": 44,
+      "value": 16.9
      }
     ],
-    "value": 18.9
+    "value": 16.9
    }
   },
   "winner": "John",
-  "margin": 14.8,
+  "margin": 12.7,
   "grade": "SLIGHT EDGE"
  }
 ]
