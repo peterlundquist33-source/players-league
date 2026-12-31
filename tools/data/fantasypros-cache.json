@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "fetched_at": "2026-12-31T15:57:26.140560+00:00",
+ "fetched_at": "2026-12-31T21:44:45.267480+00:00",
  "fantasypros_authenticated": true,
  "players": [
   {
@@ -31,10 +31,27 @@
     "espn": 3,
     "adp": 170.0,
     "fantasypros": 4,
-    "fantasycalc": 3,
+    "fantasycalc": 4,
     "sleeper": 3
    },
-   "consensus_rank": 36.6,
+   "consensus_rank": 36.8,
+   "sources": 5
+  },
+  {
+   "name": "Christian McCaffrey",
+   "pos": "RB",
+   "pro": "SF",
+   "adp": 170.0,
+   "bye": "8",
+   "pos_rank": "RB2",
+   "ranks": {
+    "espn": 7,
+    "adp": 170.0,
+    "fantasypros": 3,
+    "fantasycalc": 3,
+    "sleeper": 5
+   },
+   "consensus_rank": 37.6,
    "sources": 5
   },
   {
@@ -50,23 +67,6 @@
     "fantasypros": 2,
     "fantasycalc": 2,
     "sleeper": 9
-   },
-   "consensus_rank": 37.8,
-   "sources": 5
-  },
-  {
-   "name": "Christian McCaffrey",
-   "pos": "RB",
-   "pro": "SF",
-   "adp": 170.0,
-   "bye": "8",
-   "pos_rank": "RB2",
-   "ranks": {
-    "espn": 7,
-    "adp": 170.0,
-    "fantasypros": 3,
-    "fantasycalc": 4,
-    "sleeper": 5
    },
    "consensus_rank": 37.8,
    "sources": 5
@@ -320,10 +320,10 @@
     "espn": 27,
     "adp": 170.0,
     "fantasypros": 16,
-    "fantasycalc": 35,
+    "fantasycalc": 34,
     "sleeper": 33
    },
-   "consensus_rank": 56.2,
+   "consensus_rank": 56.0,
    "sources": 5
   },
   {
@@ -637,10 +637,10 @@
     "espn": 92,
     "adp": 170.0,
     "fantasypros": 31,
-    "fantasycalc": 41,
+    "fantasycalc": 40,
     "sleeper": 28
    },
-   "consensus_rank": 72.4,
+   "consensus_rank": 72.2,
    "sources": 5
   },
   {
@@ -671,10 +671,10 @@
     "espn": 75,
     "adp": 170.0,
     "fantasypros": 12,
-    "fantasycalc": 34,
+    "fantasycalc": 35,
     "sleeper": 82
    },
-   "consensus_rank": 74.6,
+   "consensus_rank": 74.8,
    "sources": 5
   },
   {
@@ -1010,10 +1010,10 @@
     "espn": 118,
     "adp": 170.0,
     "fantasypros": 34,
-    "fantasycalc": 40,
+    "fantasycalc": 41,
     "sleeper": 74
    },
-   "consensus_rank": 87.2,
+   "consensus_rank": 87.4,
    "sources": 5
   },
   {
@@ -1782,6 +1782,23 @@
    "sources": 5
   },
   {
+   "name": "Rico Dowdle",
+   "pos": "RB",
+   "pro": "PIT",
+   "adp": 170.0,
+   "bye": "9",
+   "pos_rank": "RB46",
+   "ranks": {
+    "espn": 106,
+    "adp": 170.0,
+    "fantasypros": 173,
+    "fantasycalc": 118,
+    "sleeper": 87
+   },
+   "consensus_rank": 130.8,
+   "sources": 5
+  },
+  {
    "name": "Kyle Monangai",
    "pos": "RB",
    "pro": "CHI",
@@ -1796,23 +1813,6 @@
     "sleeper": 79
    },
    "consensus_rank": 130.8,
-   "sources": 5
-  },
-  {
-   "name": "Rico Dowdle",
-   "pos": "RB",
-   "pro": "PIT",
-   "adp": 170.0,
-   "bye": "9",
-   "pos_rank": "RB46",
-   "ranks": {
-    "espn": 106,
-    "adp": 170.0,
-    "fantasypros": 173,
-    "fantasycalc": 119,
-    "sleeper": 87
-   },
-   "consensus_rank": 131.0,
    "sources": 5
   },
   {
@@ -2306,10 +2306,10 @@
     "espn": 189,
     "adp": 170.0,
     "fantasypros": 137,
-    "fantasycalc": 118,
+    "fantasycalc": 119,
     "sleeper": 190
    },
-   "consensus_rank": 160.8,
+   "consensus_rank": 161.0,
    "sources": 5
   },
   {
@@ -2340,10 +2340,10 @@
     "espn": 150,
     "adp": 170.0,
     "fantasypros": 170,
-    "fantasycalc": 164,
+    "fantasycalc": 165,
     "sleeper": 174
    },
-   "consensus_rank": 165.6,
+   "consensus_rank": 165.8,
    "sources": 5
   },
   {
@@ -2374,10 +2374,10 @@
     "espn": 288,
     "adp": 170.0,
     "fantasypros": 125,
-    "fantasycalc": 113,
+    "fantasycalc": 114,
     "sleeper": 143
    },
-   "consensus_rank": 167.8,
+   "consensus_rank": 168.0,
    "sources": 5
   },
   {
@@ -2465,6 +2465,23 @@
    "sources": 4
   },
   {
+   "name": "Brian Robinson Jr.",
+   "pos": "RB",
+   "pro": "ATL",
+   "adp": 170.0,
+   "bye": "11",
+   "pos_rank": "RB59",
+   "ranks": {
+    "espn": 203,
+    "adp": 170.0,
+    "fantasypros": 245,
+    "fantasycalc": 164,
+    "sleeper": 104
+   },
+   "consensus_rank": 177.2,
+   "sources": 5
+  },
+  {
    "name": "Rachaad White",
    "pos": "RB",
    "pro": "WSH",
@@ -2477,23 +2494,6 @@
     "fantasypros": 249,
     "fantasycalc": 168,
     "sleeper": 181
-   },
-   "consensus_rank": 177.4,
-   "sources": 5
-  },
-  {
-   "name": "Brian Robinson Jr.",
-   "pos": "RB",
-   "pro": "ATL",
-   "adp": 170.0,
-   "bye": "11",
-   "pos_rank": "RB59",
-   "ranks": {
-    "espn": 203,
-    "adp": 170.0,
-    "fantasypros": 245,
-    "fantasycalc": 165,
-    "sleeper": 104
    },
    "consensus_rank": 177.4,
    "sources": 5
@@ -2660,10 +2660,10 @@
     "espn": 219,
     "adp": 170.0,
     "fantasypros": 120,
-    "fantasycalc": 135,
+    "fantasycalc": 134,
     "sleeper": 286
    },
-   "consensus_rank": 186.0,
+   "consensus_rank": 185.8,
    "sources": 5
   },
   {
@@ -2826,10 +2826,10 @@
     "espn": 305,
     "adp": 170.0,
     "fantasypros": 193,
-    "fantasycalc": 171,
+    "fantasycalc": 172,
     "sleeper": 136
    },
-   "consensus_rank": 195.0,
+   "consensus_rank": 195.2,
    "sources": 5
   },
   {
@@ -3032,10 +3032,10 @@
     "espn": 289,
     "adp": 170.0,
     "fantasypros": 95,
-    "fantasycalc": 114,
+    "fantasycalc": 115,
     "sleeper": 347
    },
-   "consensus_rank": 203.0,
+   "consensus_rank": 203.2,
    "sources": 5
   },
   {
@@ -3140,10 +3140,10 @@
     "espn": 351,
     "adp": 170.0,
     "fantasypros": 180,
-    "fantasycalc": 172,
+    "fantasycalc": 173,
     "sleeper": 155
    },
-   "consensus_rank": 205.6,
+   "consensus_rank": 205.8,
    "sources": 5
   },
   {
@@ -4605,10 +4605,10 @@
     "espn": 421,
     "adp": 170.0,
     "fantasypros": 145,
-    "fantasycalc": 134,
+    "fantasycalc": 135,
     "sleeper": 840
    },
-   "consensus_rank": 342.0,
+   "consensus_rank": 342.2,
    "sources": 5
   },
   {
@@ -4686,10 +4686,10 @@
     "espn": 407,
     "adp": 170.0,
     "fantasypros": 231,
-    "fantasycalc": 115,
+    "fantasycalc": 113,
     "sleeper": 1222
    },
-   "consensus_rank": 429.0,
+   "consensus_rank": 428.6,
    "sources": 5
   },
   {
